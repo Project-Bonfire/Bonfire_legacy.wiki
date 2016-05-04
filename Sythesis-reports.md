@@ -1,4 +1,4 @@
-All the results are in 2 input NAN Gates
+All the results are gate counts
 
 |               | Combinational | Sequential | Sum   |
 |---------------|---------------|------------|-------|
