@@ -22,8 +22,8 @@ Pseudo-combinational circuits synthesis results
 
 Checkers synthesis results (checkers are fully combinational)
 
-|               | Area |
-|---------------|---------------|
-| LBDR checkers         | 58            |
-| Arbiter checkers      | 57            |
-| FIFO Control part checkers         |            |
+|               | Area | Checkers' Efficiency Index (CEI) | Fault Coverage (FC) |
+|---------------|---------------|---------------|---------------|
+| LBDR checkers         | 58            |             |             |
+| Arbiter checkers      | 57            |             |             |
+| FIFO Control part checkers         |            |             | 58            |
