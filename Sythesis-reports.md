@@ -11,10 +11,10 @@ All the results are gate counts
 | Router_Parity | 5470          | 6345       | 11815 |
 | NI            | 1296          | 2430       | 3726  |
 
-Checkers synthesis results
+Checkers synthesis results (checkers are fully combinational)
 
-|               | Combinational | 
-|---------------|---------------|
-| LBDR checkers       | 91            | 
-| Arbiter checkers          | 32            | 
-| FIFO control part checkers          | 255           | 
+|               | err_LBDR_Req_onehot | err_LBDR_Req_allzero | err_LBDR_dst_addr_checker | err_LBDR_Req_Local |
+|---------------|---------------|---------------|---------------|---------------|
+| LBDR checkers       | 58            |               |               |               | 
+| Arbiter checkers          | 32            |               |               |               | 
+| FIFO control part checkers          | 255           |               |               |               |
