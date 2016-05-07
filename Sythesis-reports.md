@@ -10,3 +10,16 @@ All the results are gate counts
 | Router        | 5025          | 6390       | 11415 |
 | Router_Parity | 5470          | 6345       | 11815 |
 | NI            | 1296          | 2430       | 3726  |
+
+Checkers synthesis results
+
+|               | Combinational | 
+|---------------|---------------|
+| LBDR checkers       | 91            | 
+| LBDR          | 32            | 
+| XBAR          | 255           | 
+| FIFO          | 535           | 
+| Parity        | 109           | 
+| Router        | 5025          | 
+| Router_Parity | 5470          | 
+| NI            | 1296          | 
