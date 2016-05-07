@@ -16,10 +16,5 @@ Checkers synthesis results
 |               | Combinational | 
 |---------------|---------------|
 | LBDR checkers       | 91            | 
-| LBDR          | 32            | 
-| XBAR          | 255           | 
-| FIFO          | 535           | 
-| Parity        | 109           | 
-| Router        | 5025          | 
-| Router_Parity | 5470          | 
-| NI            | 1296          | 
+| Arbiter checkers          | 32            | 
+| FIFO control part checkers          | 255           | 
