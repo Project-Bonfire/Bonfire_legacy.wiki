@@ -16,7 +16,7 @@ Pseudo-combinational circuits synthesis results
 |               | Area |
 |---------------|---------------|
 | LBDR          | 36            |
-| Arbiter       |             |
+| Arbiter       | 117            |
 | FIFO Control part          |            |
 
 
