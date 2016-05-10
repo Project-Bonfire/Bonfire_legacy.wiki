@@ -26,4 +26,4 @@ Checkers synthesis results (checkers are fully combinational)
 |---------------|---------------|---------------|---------------|
 | LBDR checkers         | 58            |             |             |
 | Arbiter checkers      | 57            |             |             |
-| FIFO Control part checkers         |            |             |             |
+| FIFO Control part checkers         | 39         |             |             |
