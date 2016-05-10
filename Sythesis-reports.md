@@ -17,7 +17,7 @@ Pseudo-combinational circuits synthesis results
 |---------------|---------------|
 | LBDR          | 36            |
 | Arbiter       | 117            |
-| FIFO Control part          |            |
+| FIFO Control part          | 39         |
 
 
 Checkers synthesis results (checkers are fully combinational)
@@ -26,4 +26,4 @@ Checkers synthesis results (checkers are fully combinational)
 |---------------|---------------|---------------|---------------|
 | LBDR checkers         | 58            | 98.985 %          | 99.755 %          |
 | Arbiter checkers      | 57            | 73.795 %          | 92.284 %          |
-| FIFO Control part checkers         | 39         |             |             |
+| FIFO Control part checkers         |            |             |             |
