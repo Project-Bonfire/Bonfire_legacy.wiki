@@ -40,7 +40,16 @@ The resulted pseudo-combinational version of the control part of the FIFO includ
 
 ### 1.1 FIFO control part checkers
 
+Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the logic of the control part of the FIFO, the follower checkers are introduced (which correspond to the properties that must always hold). In other words, if the property in a checker does not hold, it becomes one, otherwise (if the logic is working properly), it becomes zero: 
 
+1. **err_FIFO_control_part_DRTS_CTS**: When FIFO has not received a request, it can not send Clear to Send (When DRTS is zero, CTS must be zero).
+2. **err_FIFO_read_pointer_update**: If there is a request for reading from the FIFO (one of the read_en signals is active) and the FIFO is not empty, read pointer must be updated.
+3. **err_FIFO_read_pointer_not_update**: If there is no request for reading from the FIFO or the FIFO is empty, read pointer must not be updated (it must remain the previous value).
+4. **err_FIFO_write_pointer_update**: If there is a request for writing to the FIFO and the FIFO is not full, write pointer must be updated.
+5. **err_FIFO_write_pointer_not_update**: If there is no request for writing to the FIFO or the FIFO is full, write pointer must not be updated (it must remain the previous value). 
+6. **err_FIFO_full_empty**: The FIFO cannot be full and empty at the same time.
+7. **err_FIFO_empty**: If read_pointer and write_pointer are pointing to the same location, empty must be high (active).
+8. **err_FIFO_full**: If read_pointer is pointing to one location after write_pointer (in a circular manner), full must be high (active).
 
 ***
 
