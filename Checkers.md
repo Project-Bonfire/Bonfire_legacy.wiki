@@ -12,8 +12,8 @@ The control part of the NoC router in this project (which can also apply to most
 ### 1.1 FIFO control part Checkers
 
 As the checkers for the data-path of our NoC router are separated, we separated the data-path of FIFO from its control part, in order to propose the checkers for the control part. The control part of the FIFO includes the following input and output ports at its interface: 
-* ErdBeeren
-* 
+* Inputs
+** 
 
 ***
 
