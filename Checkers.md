@@ -4,4 +4,9 @@ In this project, we have utilized the concept of online fault detection. To this
 
 ### NoC Router control part checkers
 
+The control part of the NoC router in this project (which can also apply to most NoC routers in general) consists of the following components: 
+* FIFO control part
+* Routing Logic (LBDR)
+* Arbitration logic (Arbiter)
+
 The rest ...
