@@ -17,7 +17,10 @@ The control part of the NoC router in this project (which can also apply to most
 
 ## References
 
-[1] B. Niazmand, R. Hariharan, V. Govind, G. Jervan, T. Hollstein and J. Raik, "Extended checkers for Logic-Based Distributed Routing in Network-on-Chips," 2014 14th Biennial Baltic Electronic Conference (BEC), Tallinn, 2014, pp. 77-80.
-[2] P. Saltarelli, B. Niazmand, J. Raik, R. Hariharan, G. Jervan and T. Hollstein, "A Framework for Comprehensive Automated Evaluation of Concurrent Online Checkers," Digital System Design (DSD), 2015 Euromicro Conference on, Funchal, 2015, pp. 288-292.
-[3] P. Saltarelli, B. Niazmand, R. Hariharan, J. Raik, G. Jervan and T. Hollstein, "Automated minimization of concurrent online checkers for Network-on-Chips," Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on, Bremen, 2015, pp. 1-8.
-[4] Pietro Saltarelli, Behrad Niazmand, Jaan Raik, Vineeth Govind, Thomas Hollstein, Gert Jervan, and Ranganathan Hariharan. 2015. A Framework for Combining Concurrent Checking and On-Line Embedded Test for Low-Latency Fault Detection in NoC Routers. In Proceedings of the 9th International Symposium on Networks-on-Chip (NOCS '15). ACM, New York, NY, USA, , Article 6 , 8 pages.
+**[1]** B. Niazmand, R. Hariharan, V. Govind, G. Jervan, T. Hollstein and J. Raik, "Extended checkers for Logic-Based Distributed Routing in Network-on-Chips," 2014 14th Biennial Baltic Electronic Conference (BEC), Tallinn, 2014, pp. 77-80.
+
+**[2]** P. Saltarelli, B. Niazmand, J. Raik, R. Hariharan, G. Jervan and T. Hollstein, "A Framework for Comprehensive Automated Evaluation of Concurrent Online Checkers," Digital System Design (DSD), 2015 Euromicro Conference on, Funchal, 2015, pp. 288-292.
+
+**[3]** P. Saltarelli, B. Niazmand, R. Hariharan, J. Raik, G. Jervan and T. Hollstein, "Automated minimization of concurrent online checkers for Network-on-Chips," Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC), 2015 10th International Symposium on, Bremen, 2015, pp. 1-8.
+
+**[4]** Pietro Saltarelli, Behrad Niazmand, Jaan Raik, Vineeth Govind, Thomas Hollstein, Gert Jervan, and Ranganathan Hariharan. 2015. A Framework for Combining Concurrent Checking and On-Line Embedded Test for Low-Latency Fault Detection in NoC Routers. In Proceedings of the 9th International Symposium on Networks-on-Chip (NOCS '15). ACM, New York, NY, USA, , Article 6 , 8 pages.
