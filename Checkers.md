@@ -12,12 +12,33 @@ The control part of the NoC router in this project (which can also apply to most
 ### 1.1 FIFO control part Checkers
 
 As the checkers for the data-path of our NoC router are separated, we separated the data-path of FIFO from its control part, in order to propose the checkers for the control part. The control part of the FIFO includes the following input and output ports at its interface: 
+
 * Inputs
   * DRTS (Detect Ready To Send) from previous router/NI
-  * Read_en (Read Enable) signals from the arbitration modules
+  * Read_en (Read Enable) signals from the arbitration modules (read_en_N, read_en_E, read_en_W, read_en_S, read_en_L)
 * Outputs
   * CTS (Clear to Send) to previous router/NI
   * empty_out (Empty signal) to routing logic
+
+The resulted pseudo-combinational version of the control part of the FIFO includes the following inputs and outputs. As it can be seen, some of the inside components had generated memory modules, which are broken and takes as pseudo-inputs and pseudo-outputs to the interface of the module. Also, for the sake of higher FC and CEI, we took some of the other internal signals out to the interface in order to check some properties that must hold for them:
+
+* Inputs
+  * DRTS (Detect Ready To Send) from previous router/NI
+  * Read_en (Read Enable) signals from the arbitration modules (read_en_N, read_en_E, read_en_W, read_en_S, read_en_L)
+  * CTS_out (Cleat To Send) (which is a pseudo-input, denoting the previous value of CTS)
+  * read_pointer (Read pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-input, denoting the previous value of the read pointer)
+  * write_pointer (Write pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-input, denoting the previous value of the write pointer)
+
+* Outputs
+  * CTS_in (Cleat To Send) to previous router/NI (which is a pseudo-output, denoting the current value of CTS)
+  * read_pointer_in (Read pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-output, denoting the current value of the read pointer)
+  * write_pointer_in (Write pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-output, denoting the current value of the write pointer)
+  * empty_out (Empty signal) to routing logic
+  * full_out (Empty signal) taken from internal signals of FIFO (taken to the interface for evaluating CEI and FC by checkers)
+  * read_en_out (Empty signal) to routing logic (taken to the interface for evaluating CEI and FC by checkers)
+  * write_en_out (Empty signal) to routing logic (taken to the interface for evaluating CEI and FC by checkers)
+
+
 
 ***
 
