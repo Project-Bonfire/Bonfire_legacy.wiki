@@ -9,7 +9,7 @@ The control part of the NoC router in this project (which can also apply to most
 * Routing Logic (LBDR)
 * Arbitration logic (Arbiter)
 
-### 1.1 FIFO control part Checkers
+### 1.1 Pseudo-combinational version of FIFO control part
 
 As the checkers for the data-path of our NoC router are separated, we separated the data-path of FIFO from its control part, in order to propose the checkers for the control part. The control part of the FIFO includes the following input and output ports at its interface: 
 
@@ -37,6 +37,8 @@ The resulted pseudo-combinational version of the control part of the FIFO includ
   * full_out (Empty signal) taken from internal signals of FIFO (taken to the interface for evaluating CEI and FC by checkers)
   * read_en_out (Empty signal) to routing logic (taken to the interface for evaluating CEI and FC by checkers)
   * write_en_out (Empty signal) to routing logic (taken to the interface for evaluating CEI and FC by checkers)
+
+### 1.1 FIFO control part checkers
 
 
 
