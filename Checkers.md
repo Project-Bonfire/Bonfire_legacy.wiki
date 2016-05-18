@@ -51,6 +51,22 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 7. **err_FIFO_empty**: If read_pointer and write_pointer are pointing to the same location, empty must be high (active).
 8. **err_FIFO_full**: If read_pointer is pointing to one location after write_pointer (in a circular manner), full must be high (active).
 
+### 1.5. FIFO Control Part checkers' Detection Absolute Weights
+
+| Checker name               | Checker Weight (no. of detections) |
+|---------------|---------------|------------|-------|
+| err_FIFO_write_pointer_not_update       | 1640            |
+| err_FIFO_read_pointer_update          | 800            |
+| err_FIFO_read_pointer_not_update          | 800           |
+| err_FIFO_full          | 680           |
+| err_FIFO_empty          | 640           |
+| err_FIFO_write_pointer_update          | 240           |
+| err_FIFO_control_part_DRTS_CTS          | 220           |
+| err_FIFO_full_empty          | 160           |
+
+***
+
+
 ### 1.3. Pseudo-combinational version of LBDR
 
 The pseudo-combinational version of the routing logic (LBDR) has the following primary and pseudo- inputs and outputs at its interface: 
