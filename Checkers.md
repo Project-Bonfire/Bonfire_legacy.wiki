@@ -98,6 +98,14 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 3. **err_Arbiter_state_onehot**: If we make the state variable of the arbiter (state_in) one-hot, it must follow the one-hot fashion.
 4. **err_Arbiter_no_req_Grant**: If there is no request for arbitration and the next router/NI is also not ready to receive any flits, the arbiter must not active any Grant signals in its output.
 
+### 1.4. Arbiter checkers' Detection Absolute Weights
+
+| Checker name               | Weight (no. of detections) |
+|---------------|---------------|------------|-------|
+| err_Arbiter_state_onehot       | 18239            |
+| err_Arbiter_Xbar_sel_onehot          | 5084            |
+| err_Arbiter_Grants_onehot          | 1891           |
+| err_Arbiter_no_req_Grant          | 15           |
 
 ***
 
