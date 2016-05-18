@@ -64,7 +64,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 | err_FIFO_control_part_DRTS_CTS          | 220           |
 | err_FIFO_full_empty          | 160           |
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/15372277/6f4127bc-1d48-11e6-8355-ba745b9d1970.png"  align="middle" alt="Figure1" width="300px"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/15372277/6f4127bc-1d48-11e6-8355-ba745b9d1970.png"  align="middle" alt="Figure1" width="500px"> 
 
 ***
 
