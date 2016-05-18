@@ -17,7 +17,7 @@ Pseudo-combinational circuits synthesis results
 |---------------|---------------|
 | LBDR          | 36            |
 | Arbiter       | 117            |
-| FIFO Control part  (not finalized)      | 42         |
+| FIFO Control part *      | 42         |
 
 
 Checkers synthesis results (checkers are fully combinational)
@@ -25,5 +25,5 @@ Checkers synthesis results (checkers are fully combinational)
 |               | Area | Checkers' Efficiency Index (CEI) | Fault Coverage (FC) |
 |---------------|---------------|---------------|---------------|
 | LBDR checkers         | 58            | 98.985 %          | 99.755 %          |
-| Arbiter checkers (not finalized)    | 57            | 73.795 %          | 92.284 %          |
-| FIFO Control part checkers  (not finalized)      | 67         | 61.266 %          | 80.875 %          |
+| Arbiter checkers *    | 57            | 73.795 %          | 92.284 %          |
+| FIFO Control part checkers *      | 67         | 61.266 %          | 80.875 %          |
