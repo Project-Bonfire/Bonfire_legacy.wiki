@@ -80,11 +80,23 @@ The pseudo-combinational version of the arbitration logic (Arbiter) has the foll
 * Inputs 
   * Req_N, Req_E, Req_W, Req_S, Req_L, which denote the requests coming from the LBDR modules of different input ports (because of using XY routing, they must follow the one-hot fashion).
   * DCTS (Detect Clear To Send), which detects the CTS signal from the input FIFO of the next router/NI (for hand-shaking)
-  * RTS_FF, which stores the previous value of the RTS signal (used to signaling the next router that the data on the output port is valid)
-  * state, which is taken from the internal signal of the Arbiter, it shows the state of the arbiter (normally it is not encoded as one-hot, but for better detectability of faults, we can assume them as one-hot). State shows the arbiter has in which condition according to the grant given previously (maybe) to one of the requesting inputs. 
+  * RTS_FF, which stores the previous value of the RTS signal (used for signaling the next router that the data on the output port is valid)
+  * state, which is taken from the internal signal of the Arbiter, it shows previous value of the state of the arbiter (normally it is not encoded as one-hot, but for better detectability of faults, we can assume them as one-hot). State shows the arbiter has in which condition according to the grant given previously (maybe) to one of the requesting inputs. 
 
 * Outputs 
-  * The rest ...
+  * Grant_N, Grant_E, Grant_W, Grant_S, Grant_L, which are the grant signals from the Arbiter sent to the corresponding FIFOs. Each grant is generated based on the request that comes from the LBDR of an input port. Only of the grant signals can go active at a time. 
+  * Xbar_sel, which is encoded as one-hot, and controls the select line of the XBAR. The XBAR is implemented as a one-hot Multiplexer (MUX). The reason for choosing one-hop is better detectability of single stuck-at faults. 
+  * RTS_FF_in, which stores the current value of the RTS signal (used for signaling the next router that the data on the output port is valid)
+  * state_in, which is taken from the internal signal of the Arbiter, it shows the current value of the state of the arbiter (normally it is not encoded as one-hot, but for better detectability of faults, we can assume them as one-hot). State shows the arbiter has in which condition according to the grant given previously (maybe) to one of the requesting inputs. 
+
+### 1.4. Arbiter checkers
+
+Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the Arbiter logic, the following checkers are introduced (which correspond to the properties that must always hold). Similar to the previous checkers, if the property in a checker does not hold, it becomes one, otherwise (if the logic is working properly), it becomes zero: 
+
+1. **err_Arbiter_Grants_onehot**: Arbiter Grants must be one-hot.
+2. **err_Arbiter_Xbar_sel_onehot**: Arbiter select lines for Crossbar Switch must be one-hot.
+3. **err_Arbiter_state_onehot**: If we make the state variable of the arbiter (state_in) one-hot, it must follow the one-hot fashion.
+4. **err_Arbiter_no_req_Grant**: If there is no request for arbitration and the next router/NI is also not ready to receive any flits, the arbiter must not active any Grant signals in its output.
 
 
 ***
