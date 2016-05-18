@@ -142,6 +142,16 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 
 ***
 
+## Checkers Efficiency and Fault Coverage results
+
+|               | Checkers' Efficiency Index (CEI) | Fault Coverage (FC) |
+|---------------|---------------|---------------|
+| LBDR checkers         | 98.985 %          | 99.755 %          |
+| Arbiter checkers *    | 73.795 %          | 92.284 %          |
+| FIFO Control part checkers *      | 61.266 %          | 80.875 %          |
+
+***
+
 ## References
 
 **[1]** B. Niazmand, R. Hariharan, V. Govind, G. Jervan, T. Hollstein and J. Raik, "Extended checkers for Logic-Based Distributed Routing in Network-on-Chips," 2014 14th Biennial Baltic Electronic Conference (BEC), Tallinn, 2014, pp. 77-80.
