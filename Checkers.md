@@ -25,12 +25,12 @@ The resulted pseudo-combinational version of the control part of the FIFO includ
 * Inputs
   * DRTS (Detect Ready To Send) from previous router/NI
   * Read_en (Read Enable) signals from the arbitration modules (read_en_N, read_en_E, read_en_W, read_en_S, read_en_L)
-  * CTS_out (Cleat To Send) (which is a pseudo-input, denoting the previous value of CTS)
+  * CTS_out (Clear To Send) (which is a pseudo-input, denoting the previous value of CTS)
   * read_pointer (Read pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-input, denoting the previous value of the read pointer)
   * write_pointer (Write pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-input, denoting the previous value of the write pointer)
 
 * Outputs
-  * CTS_in (Cleat To Send) to previous router/NI (which is a pseudo-output, denoting the current value of CTS)
+  * CTS_in (Clear To Send) to previous router/NI (which is a pseudo-output, denoting the current value of CTS)
   * read_pointer_in (Read pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-output, denoting the current value of the read pointer)
   * write_pointer_in (Write pointer of FIFO) taken from internal signals of FIFO (which is a pseudo-output, denoting the current value of the write pointer)
   * empty_out (Empty signal) to routing logic
@@ -76,6 +76,15 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 ### 1.4. Pseudo-combinational version of Arbiter
 
 The pseudo-combinational version of the arbitration logic (Arbiter) has the following primary and pseudo- inputs and outputs at its interface: 
+
+* Inputs 
+  * Req_N, Req_E, Req_W, Req_S, Req_L, which denote the requests coming from the LBDR modules of different input ports (because of using XY routing, they must follow the one-hot fashion).
+  * DCTS (Detect Clear To Send), which detects the CTS signal from the input FIFO of the next router/NI (for hand-shaking)
+  * RTS_FF, which stores the previous value of the RTS signal (used to signaling the next router that the data on the output port is valid)
+  * state, which is taken from the internal signal of the Arbiter, it shows the state of the arbiter (normally it is not encoded as one-hot, but for better detectability of faults, we can assume them as one-hot). State shows the arbiter has in which condition according to the grant given previously (maybe) to one of the requesting inputs. 
+
+* Outputs 
+  * The rest ...
 
 
 ***
