@@ -100,7 +100,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 | err_LBDR_dst_addr_checker          | 436           |
 | err_LBDR_Req_Local          | 46           |
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/15372275/6f40b50c-1d48-11e6-9b66-b67e7df4327b.png"  align="middle" alt="Figure2"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/15372275/6f40b50c-1d48-11e6-9b66-b67e7df4327b.png"  align="middle" alt="Figure2" width="500px"> 
 
 ***
 
@@ -138,7 +138,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 | err_Arbiter_Grants_onehot          | 1891           |
 | err_Arbiter_no_req_Grant          | 15           |
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/15372276/6f40c39e-1d48-11e6-93c2-1e7e81785101.png"  align="middle" alt="Figure3"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/15372276/6f40c39e-1d48-11e6-93c2-1e7e81785101.png"  align="middle" alt="Figure3" width="500px"> 
 
 ***
 
