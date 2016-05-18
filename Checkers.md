@@ -73,6 +73,17 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 3. **err_LBDR_dst_addr_checker**: Depending on the location of the destination node with respect to the current node, if wrong requests from LBDR go active, there is a fault.
 4. **err_LBDR_Req_Local**: If the header flit has reached its destination node, the L output request of LBDR must go active and others must be zero
 
+### 1.5. LBDR checkers' Detection Absolute Weights
+
+| Checker name               | Checker Weight (no. of detections) |
+|---------------|---------------|------------|-------|
+| err_LBDR_Req_onehot       | 1276            |
+| err_LBDR_Req_allzero          | 832            |
+| err_LBDR_dst_addr_checker          | 436           |
+| err_LBDR_Req_Local          | 46           |
+
+***
+
 ### 1.4. Pseudo-combinational version of Arbiter
 
 The pseudo-combinational version of the arbitration logic (Arbiter) has the following primary and pseudo- inputs and outputs at its interface: 
@@ -89,7 +100,7 @@ The pseudo-combinational version of the arbitration logic (Arbiter) has the foll
   * RTS_FF_in, which stores the current value of the RTS signal (used for signaling the next router that the data on the output port is valid)
   * state_in, which is taken from the internal signal of the Arbiter, it shows the current value of the state of the arbiter (normally it is not encoded as one-hot, but for better detectability of faults, we can assume them as one-hot). State shows the arbiter has in which condition according to the grant given previously (maybe) to one of the requesting inputs. 
 
-### 1.4. Arbiter checkers
+### 1.5. Arbiter checkers
 
 Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the Arbiter logic, the following checkers are introduced (which correspond to the properties that must always hold). Similar to the previous checkers, if the property in a checker does not hold, it becomes one, otherwise (if the logic is working properly), it becomes zero: 
 
@@ -98,9 +109,9 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 3. **err_Arbiter_state_onehot**: If we make the state variable of the arbiter (state_in) one-hot, it must follow the one-hot fashion.
 4. **err_Arbiter_no_req_Grant**: If there is no request for arbitration and the next router/NI is also not ready to receive any flits, the arbiter must not active any Grant signals in its output.
 
-### 1.4. Arbiter checkers' Detection Absolute Weights
+### 1.6. Arbiter checkers' Detection Absolute Weights
 
-| Checker name               | Weight (no. of detections) |
+| Checker name               | Checker Weight (no. of detections) |
 |---------------|---------------|------------|-------|
 | err_Arbiter_state_onehot       | 18239            |
 | err_Arbiter_Xbar_sel_onehot          | 5084            |
