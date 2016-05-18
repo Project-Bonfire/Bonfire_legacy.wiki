@@ -142,7 +142,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 
 ***
 
-## Checkers Efficiency and Fault Coverage results
+### Checkers Efficiency and Fault Coverage results
 
 |               | Checkers' Efficiency Index (CEI) | Fault Coverage (FC) |
 |---------------|---------------|---------------|
