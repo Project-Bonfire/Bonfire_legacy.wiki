@@ -100,7 +100,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 | err_LBDR_dst_addr_checker          | 436           |
 | err_LBDR_Req_Local          | 46           |
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/15372275/6f40b50c-1d48-11e6-9b66-b67e7df4327b.png"  align="middle" alt="Figure2" width="500px"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/15372731/88637f4a-1d4a-11e6-90a0-a54d6ef6e946.png"  align="middle" alt="Figure2" width="500px"> 
 
 ***
 
