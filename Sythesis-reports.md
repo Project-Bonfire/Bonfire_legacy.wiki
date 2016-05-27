@@ -2,22 +2,22 @@ All the results are based on AMS 0.18 um CMOS technology library
 
 |               | Combinational | Sequential | Sum   |
 |---------------|---------------|------------|-------|
-| Arbiter       | 91            | 36         | 127   |
-| LBDR          | 32            | 45         | 77    |
-| XBAR          | 255           | 0          | 255   |
-| FIFO          | 535           | 1197       | 1732  |
-| Parity        | 109           | 0          | 109   |
+| Arbiter       | 587            | 259         | 846   |
+| LBDR          | 194            | 324         | 519    |
+| XBAR          | 2173           | 0          | 2173   |
+| FIFO          | 5371           | 8650       | 14021  |
+| Parity        | 663           | 0          | 663   |
 | Router        | 41672          | 46174       | 87847 |
 | Router with control part checkers| 47698 | 47148 | 94846 |
-| Router_Parity | 5470          | 6345       | 11815 |
-| NI            | 1296          | 2430       | 3726  |
+| Router_Parity | 44989          | 46174       | 91163 |
+| NI            | 22601          | 34438       | 57040  |
 
 Pseudo-combinational circuits synthesis results
 
 |               | Area |
 |---------------|---------------|
-| LBDR          | 36            |
-| Arbiter       | 117            |
+| LBDR *         | 36            |
+| Arbiter *      | 117            |
 | FIFO Control part *      | 42         |
 
 
@@ -25,6 +25,6 @@ Checkers synthesis results (checkers are fully combinational)
 
 |               | Area |
 |---------------|---------------|
-| LBDR checkers         | 58            |
+| LBDR checkers *        | 58            |
 | Arbiter checkers *    | 57            |
 | FIFO Control part checkers *      | 67         |
