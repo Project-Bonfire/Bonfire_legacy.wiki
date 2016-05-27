@@ -7,7 +7,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | XBAR          | 255           | 0          | 255   |
 | FIFO          | 535           | 1197       | 1732  |
 | Parity        | 109           | 0          | 109   |
-| Router        | 41672          | 46174       | 42491 |
+| Router        | 41672          | 46174       | 87847 |
 | Router with control part checkers| 47698 | 47148 | 94846 |
 | Router_Parity | 5470          | 6345       | 11815 |
 | NI            | 1296          | 2430       | 3726  |
