@@ -2,12 +2,14 @@ All the results are based on AMS 0.18 um CMOS technology library
 
 |               | Combinational | Sequential | Sum   |
 |---------------|---------------|------------|-------|
-| Arbiter       | 587            | 259         | 846   |
-| LBDR          | 194            | 324         | 519    |
-| XBAR          | 2173           | 0          | 2173   |
-| FIFO          | 5371           | 8650       | 14021  |
+| Arbiter       | 587           | 259        | 846   |
+| LBDR          | 194           | 324        | 519   |
+| XBAR          | 2173          | 0          | 2173  |
+| FIFO          | 5371          | 8650       | 14021 |
 | Parity        | 663           | 0          | 663   |
-| Router        | 41672          | 46174       | 87847 |
+| Hamming       | 5323          | 73         | 5396  |
+| CRC           | 299           | 908        | 1207  |
+| Router        | 41672         | 46174      | 87847 |
 | Router with control part checkers| 47698 | 47148 | 94846 |
 | Router_Parity | 44989          | 46174       | 91163 |
 | NI            | 22601          | 34438       | 57040  |
