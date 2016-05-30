@@ -18,15 +18,15 @@ Pseudo-combinational circuits synthesis results
 
 |               | Area |
 |---------------|---------------|
-| LBDR          | 217            |
-| Arbiter      | 685           |
-| FIFO Control part      | 259        |
+| LBDR          |            |
+| Arbiter      |           |
+| FIFO Control part      | 519        |
 
 
 Checkers synthesis results (checkers are fully combinational)
 
 |               | Area |
 |---------------|---------------|
-| LBDR checkers         | 338            |
-| Arbiter checkers    | 392           |
-| FIFO Control part checkers      | 381        |
+| LBDR checkers         |            |
+| Arbiter checkers    |           |
+| FIFO Control part checkers      | 973        |
