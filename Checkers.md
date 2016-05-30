@@ -50,6 +50,8 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 6. **err_FIFO_full_empty**: The FIFO cannot be full and empty at the same time.
 7. **err_FIFO_empty**: If read_pointer and write_pointer are pointing to the same location, empty must be high (active).
 8. **err_FIFO_full**: If read_pointer is pointing to one location after write_pointer (in a circular manner), full must be high (active).
+9. **err_FIFO_write_pointer_onehot**: The read_pointer of FIFO must follow the one-hot fashion (both the previous value and the current value).
+10. **err_FIFO_read_pointer_onehot**: The write_pointer of FIFO must follow the one-hot fashion (both the previous value and the current value).
 
 ### FIFO Control Part checkers' Detection Absolute Weights
 
