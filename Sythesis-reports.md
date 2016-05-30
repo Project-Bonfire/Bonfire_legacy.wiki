@@ -9,9 +9,9 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Parity        | 663           | 0          | 663   |
 | Hamming       | 5323          | 73         | 5396  |
 | CRC           | 299           | 908        | 1207  |
-| Router        | 41672         | 46174      | 87847 |
-| Router with control part checkers| 47698 | 47148 | 94846 |
-| Router with Parity | 44989          | 46174       | 91163 |
+| Router *        | 41672         | 46174      | 87847 |
+| Router with control part checkers *| 47698 | 47148 | 94846 |
+| Router with Parity * | 44989          | 46174       | 91163 |
 | NI            | 22601          | 34438       | 57040  |
 
 Pseudo-combinational circuits synthesis results
