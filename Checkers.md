@@ -148,7 +148,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 |---------------|---------------|---------------|
 | LBDR checkers         | 98.985 %          | 99.755 %          |
 | Arbiter checkers *    | 73.795 %          | 92.284 %          |
-| FIFO Control part checkers *      | 61.266 %          | 80.875 %          |
+| FIFO Control part checkers *      | 90.901 %          | 96.157 %          |
 
 ***
 
