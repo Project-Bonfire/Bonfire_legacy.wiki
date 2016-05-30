@@ -7,16 +7,17 @@ All the results are based on AMS 0.18 um CMOS technology library
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
 | Router *      | 40515         | 47388      | 87903 |
-| Router with control part checkers *| 47698 | 47148 | 94846 |
-| Router with Parity * | 44989          | 46174       | 91163 |
+| Router with control part checkers *|   |   |   |
+| Router with Parity * |   43479 |    47388    |  90867 |
 | NI            | 22601          | 34438       | 57040  |
 
 Error Detection and correction units:
 
 |               | Combinational | Sequential | Sum   |
 |---------------|---------------|------------|-------|
-| Hamming enc   |               |            |       |
-| Hamming dec   |               |            |       |
+| Hamming total |    8560       |    0       |  8560 |
+| Hamming enc   |    1484       |      0     | 1484  |
+| Hamming dec   |    7064       |    0       |  7064 |
 | CRC           | 299           | 908        | 1207  |
 | Parity        | 663           | 0          | 663   |
 
