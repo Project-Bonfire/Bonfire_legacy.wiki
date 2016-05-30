@@ -5,7 +5,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Arbiter       | 587           | 259        | 846   |
 | LBDR          | 194           | 324        | 519   |
 | XBAR          | 2173          | 0          | 2173  |
-| FIFO          | 5077          | 8893       | 13970 |
+| FIFO          | 5308          | 8893       | 14202 |
 | Parity        | 663           | 0          | 663   |
 | Hamming       | 5323          | 73         | 5396  |
 | CRC           | 299           | 908        | 1207  |
