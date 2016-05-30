@@ -66,7 +66,7 @@ Based on the primary inputs/outputs and pseudo-inputs/outputs inferred from the 
 |err_FIFO_full_empty| 160  |
 |err_FIFO_write_pointer_update| 135 |
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/15372277/6f4127bc-1d48-11e6-8355-ba745b9d1970.png"  align="middle" alt="Figure1" width="500px"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/15654931/8fa0da94-2698-11e6-9d8d-aa852a06b038.png"  align="middle" alt="Figure1" width="500px"> 
 
 ***
 
