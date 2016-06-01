@@ -17,7 +17,7 @@ Error Detection and correction units:
 |---------------|---------------|------------|-------|
 | Hamming total |    8560       |    0       |  8560 |
 | Hamming enc   |    1484       |      0     | 1484  |
-| Hamming dec   |    7064       |    0       |  7064 |
+| Hamming dec   |    7050       |    0       |  7064 |
 | CRC           | 299           | 908        | 1207  |
 | Parity        | 663           | 0          | 663   |
 
