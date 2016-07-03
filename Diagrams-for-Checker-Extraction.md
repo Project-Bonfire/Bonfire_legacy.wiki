@@ -1,5 +1,7 @@
 The main Idea here is to go into details of the architecture and extract relevant checkers. To Do so, we need a systematic approach for checker selection. One way to do that is to extract the flow chart of the system and check all the paths and also extract higher level information about these parts.
 
+This approach is rather expensive since we are checking every property of the circuit at the lowest level.
+
 ## LBDR 
 ![](https://cloud.githubusercontent.com/assets/6337603/16546124/c18fcecc-4149-11e6-9c78-e3a4d9dd29de.png)
 
