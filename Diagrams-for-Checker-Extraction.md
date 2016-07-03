@@ -5,8 +5,8 @@ This approach is rather expensive since we are checking every property of the ci
 ## LBDR 
 ![](https://cloud.githubusercontent.com/assets/6337603/16546124/c18fcecc-4149-11e6-9c78-e3a4d9dd29de.png)
 
+### Lower level checkrs:
 We can see that these cases are available for LBDR:
-* if (flit = header and empty = 0) then requests should be one hot
 * if (flit = header and empty = 1) then all request should keep the previous value
 * if (flit = Tail) then all requests should be Zero
 * if (flit /= Header and flit /= Tail) then all request should keep the previous value
@@ -20,15 +20,15 @@ We can see that these cases are available for LBDR:
     * if cur_addr(NoC_size-1 downto NoC_size/2) < dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 1
     * if cur_addr(NoC_size-1 downto NoC_size/2) >= dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 0
 
-with these checkers, we can reach 97.0 % coverage already. the only part that is not covered is if the request inputs are generated correctly based on the X1 signals. To check that, we can build the following checkers:
-
 * if flit_type = "001" and empty = '0' then Req_N_in should be equal to (N1_out and not E1_out and not W1_out)
 * if flit_type = "001" and empty = '0' then Req_E_in should be equal to ((E1_out and not N1_out and not S1_out) or (E1_out and N1_out) or (E1_out and S1_out)))
 * if flit_type = "001" and empty = '0' then Req_W_in should be equal to ((W1_out and not N1_out and not S1_out) or (W1_out and N1_out) or (W1_out and S1_out)) )
 * if flit_type = "001" and empty = '0' then Req_S_in should be equal to (S1_out and not E1_out and not W1_out)
 * if ( flit_type = "001" and empty = '0' then Req_L_in should be equal to (not N1_out and not E1_out and not W1_out and not S1_out) )
 
+### Higher level checkers
 as an extension, we can have a higher level checker that checks Req_L_in as well:
+* if (flit = header and empty = 0) then requests should be one hot
 * if flit_type is header and empty is 0 and cur_addr = dst_addr then Req_L_in should be '1'
 
 With these checkers, we get to 100% coverage.
