@@ -30,6 +30,8 @@ with these checkers, we can reach 97.0 % coverage already. the only part that is
 as an extension, we can have a higher level checker that checks Req_L_in as well:
 * if flit_type is header and empty is 0 and cur_addr = dst_addr then Req_L_in should be '1'
 
+With these checkers, we get to 100% coverage.
+
 ## FIFO
 ![](https://cloud.githubusercontent.com/assets/6337603/16546111/0556ae60-4149-11e6-90b8-45caa2b213fe.png)
 
