@@ -6,4 +6,4 @@
 ![](https://cloud.githubusercontent.com/assets/6337603/16544870/637355be-411e-11e6-961b-6ab6f4e50eef.png)
 
 # Arbiter
-![](https://cloud.githubusercontent.com/assets/6337603/16544877/9276a87a-411e-11e6-85d1-e7ecd5981bed.png)
+![](https://cloud.githubusercontent.com/assets/6337603/16544885/e39f5940-411e-11e6-854d-a609c9191316.png)
