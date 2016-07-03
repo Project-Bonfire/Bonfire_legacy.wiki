@@ -11,6 +11,14 @@ We can see that these cases are available for LBDR:
 * if (flit = Tail) then all requests should be Zero
 * if (flit /= Header and flit /= Tail) then all request should keep the previous value
 * We can find 8 checkers that checks the properties of N1, E1, W1 and S1 (shown with arrows)
+    * if dst_addr(NoC_size-1 downto NoC_size/2) < cur_addr(NoC_size-1 downto NoC_size/2) then N1 should be 1
+    * if dst_addr(NoC_size-1 downto NoC_size/2) >= cur_addr(NoC_size-1 downto NoC_size/2) then N1 should be 0
+    * if cur_addr((NoC_size/2)-1 downto 0) < dst_addr((NoC_size/2)-1 downto 0) then E should be 1
+    * if cur_addr((NoC_size/2)-1 downto 0) >= dst_addr((NoC_size/2)-1 downto 0) then E should be 0
+    * if dst_addr((NoC_size/2)-1 downto 0) < cur_addr((NoC_size/2)-1 downto 0) then W should be 1
+    * if dst_addr((NoC_size/2)-1 downto 0) >= cur_addr((NoC_size/2)-1 downto 0) then W should be 0
+    * if cur_addr(NoC_size-1 downto NoC_size/2) < dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 1
+    * if cur_addr(NoC_size-1 downto NoC_size/2) >= dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 0
 
 ## FIFO
 ![](https://cloud.githubusercontent.com/assets/6337603/16546111/0556ae60-4149-11e6-90b8-45caa2b213fe.png)
