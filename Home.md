@@ -6,6 +6,7 @@ Welcome to EHA Project Wiki, This project contains the following parts:
    * [[Minimization Framework]]
       * [[Greedy Heuristics]]
       * [[Branch and Bound]]
+* [[Data-Path error detection/correction mechanisms]]
 
 For detailed reports about the system please refer to:
 * [[Synthesis reports]]
