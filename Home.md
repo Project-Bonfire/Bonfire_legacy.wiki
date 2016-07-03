@@ -1,2 +1,8 @@
+Welcome to EHA Project Wiki, This project contains the following parts:
+* [[NoC Router]]
+* [[Checkers]]
+   * [[Diagrams for Checker Extraction]]
+   * [[Minimization Framework]]
 
-
+For detailed reports about the system please refer to:
+* [[Synthesis reports]]
