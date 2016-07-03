@@ -8,7 +8,7 @@ We can see that these cases are available for LBDR:
 * if (flit = header and empty = 1) then all request should keep the previous value
 * if (flit = Tail) then all requests should be Zero
 * if (flit /= Header and flit /= Tail) then all request should keep the previous value
-* We can find 8 checkers that checks the properties of N1 to S1
+* We can find 8 checkers that checks the properties of N1, E1, W1 and S1 (shown with arrows)
 
 ## FIFO
 ![](https://cloud.githubusercontent.com/assets/6337603/16546111/0556ae60-4149-11e6-90b8-45caa2b213fe.png)
