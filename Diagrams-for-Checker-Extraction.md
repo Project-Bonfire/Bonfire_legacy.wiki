@@ -19,6 +19,8 @@ We can see that these cases are available for LBDR:
     * if dst_addr((NoC_size/2)-1 downto 0) >= cur_addr((NoC_size/2)-1 downto 0) then W should be 0
     * if cur_addr(NoC_size-1 downto NoC_size/2) < dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 1
     * if cur_addr(NoC_size-1 downto NoC_size/2) >= dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 0
+with these checkers, we can reach 97.0 % coverage already. the only part that is not covered is if the request inputs are generated correctly based on the X1 signals. To check that, we can build the following checkers:
+
 
 ## FIFO
 ![](https://cloud.githubusercontent.com/assets/6337603/16546111/0556ae60-4149-11e6-90b8-45caa2b213fe.png)
