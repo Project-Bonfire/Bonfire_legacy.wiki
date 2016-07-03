@@ -19,6 +19,7 @@ We can see that these cases are available for LBDR:
     * if dst_addr((NoC_size/2)-1 downto 0) >= cur_addr((NoC_size/2)-1 downto 0) then W should be 0
     * if cur_addr(NoC_size-1 downto NoC_size/2) < dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 1
     * if cur_addr(NoC_size-1 downto NoC_size/2) >= dst_addr(NoC_size-1 downto NoC_size/2) then S1 should be 0
+
 with these checkers, we can reach 97.0 % coverage already. the only part that is not covered is if the request inputs are generated correctly based on the X1 signals. To check that, we can build the following checkers:
 
 * if flit_type = "001" and empty = '0' then Req_N_in should be equal to (N1_out and not E1_out and not W1_out)
