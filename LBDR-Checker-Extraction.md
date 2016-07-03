@@ -23,10 +23,12 @@ We can see that these cases are available for LBDR:
 * if ( flit_type = "001" and empty = '0' then Req_L_in should be equal to (not N1_out and not E1_out and not W1_out and not S1_out) )
 
 ### Higher level checkers
-as an extension, we can have a higher level checker that checks Req_L_in as well:
+as an extension, we can have higher level checkers, please note that these checkers arent directly extracted from the flow charts and they are not checking structural properties but they are more abstract:
 * if (flit = header and empty = 0) then requests should be one hot
 * if flit_type is header and empty is 0 and cur_addr = dst_addr then Req_L_in should be '1'
 
-With these checkers, we get to 100% coverage.
-
-
+#### proposal for high level checkers
+* if flit_type is header and empty is 0  and destination is on the west side of the current node, then request Req_W_in should be 1
+* if flit_type is header and empty is 0  and destination is on the north of the current node, then request Req_N_in should be 1
+* if flit_type is header and empty is 0  and destination is on the south of the current node, then request Req_S_in should be 1
+* if flit_type is header and empty is 0  and destination is on the east side of the current node, then request Req_E_in should be 1
