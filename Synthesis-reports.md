@@ -7,7 +7,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
 | Router *      | 40515         | 47388      | 87903 |
-| Router with control part checkers *|   |   |   |
+| Router with control part checkers *| 59414  | 48361  | 107775  |
 | Router with Parity * |   43479 |    47388    |  90867 |
 | NI            | 22601          | 34438       | 57040  |
 
