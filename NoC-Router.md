@@ -9,3 +9,9 @@ Fig. 2 shows an overview of the same router architecture, but with credit-based 
 <img src = "https://cloud.githubusercontent.com/assets/7483294/16945008/eae0134a-4dab-11e6-891e-e1108321209a.png"  align="middle" alt="Figure2"> 
 
 **Figure 2.** High level overview of the NoC router with credit-based flow control
+
+The implementation of the allocator in the NoC router with credit-based flow control is illustrated in Fig. 3. 
+
+<img src = "https://cloud.githubusercontent.com/assets/7483294/17631499/8fd30480-60d9-11e6-80bf-3fc9b7d8a9b8.png"  align="middle" alt="Figure3"> 
+
+**Figure 3.** Overview of the allocator unit in NoC router with credit-based flow control
