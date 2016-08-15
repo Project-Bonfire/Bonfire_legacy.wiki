@@ -6,7 +6,7 @@ Fig. 1 shows an overview of the architecture of the NoC router written in VHDL w
 
 Fig. 2 shows an overview of the same router architecture, but with credit-based flow control instead of CTS/RTS handshaking. 
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/16945008/eae0134a-4dab-11e6-891e-e1108321209a.png"  align="middle" alt="Figure2"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/17666031/8fa4d6b4-6313-11e6-8b35-e1bce4ae5a78.png"  align="middle" alt="Figure2"> 
 
 **Figure 2.** High level overview of the NoC router with credit-based flow control
 
