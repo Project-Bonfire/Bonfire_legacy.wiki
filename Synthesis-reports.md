@@ -11,7 +11,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Router with Parity * |   43479 |    47388    |  90867 |
 | NI            | 22601          | 34438       | 57040  |
 | 2x2 Network   |                |             |        |
-| 2x2 LV Network (Leight-weight) | 49993       | 40247      | 90240        |
+| 2x2 LV Network (Light-weight) | 49993       | 40247      | 90240        |
 
 Error Detection and correction units:
 
