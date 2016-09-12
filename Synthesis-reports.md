@@ -10,7 +10,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Router with control part checkers *| 59414  | 48361  | 107775  |
 | Router with Parity * |   43479 |    47388    |  90867 |
 | NI            | 22601          | 34438       | 57040  |
-| 2x2 Network   |                |             |        |
+ 
 
 
 Error Detection and correction units:
