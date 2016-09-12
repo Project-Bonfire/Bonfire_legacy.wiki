@@ -5,7 +5,7 @@ Welcome to EHA Project Wiki, This project contains the following parts:
          * [[LBDR Checker Extraction]]
          * [[FIFO Checker Extraction]]
          * [[Arbiter Checker Extraction]]
-         * [[Checker supplementary results]] 
+         * [[Checkers supplementary results]] 
       * [[Data-Path error detection/correction mechanisms]] 
       * [[Synthesis reports]]
   * [[credit based router]]
