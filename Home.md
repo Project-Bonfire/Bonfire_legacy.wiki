@@ -8,5 +8,5 @@ Welcome to EHA Project Wiki, This project contains the following parts:
               * [[Arbiter Checker Extraction]]
       * [[Data-Path error detection/correction mechanisms]] 
       * [[Synthesis reports]]
-  * credit based router
+  * [[credit based router]]
 
