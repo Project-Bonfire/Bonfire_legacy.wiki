@@ -9,3 +9,5 @@ Welcome to EHA Project Wiki, This project contains the following parts:
       * [[Synthesis reports]]
   * [[credit based router]]
 
+*Light Weight (LV) Network 
+
