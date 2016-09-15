@@ -6,9 +6,9 @@ All the results are based on AMS 0.18 um CMOS technology library
 | LBDR          | 211           | 324        | 536   |
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
-| Router *      | 40515         | 47388      | 87903 |
-| Router with control part checkers *| 59414  | 48361  | 107775  |
-| Router with Parity * |   43479 |    47388    |  90867 |
+| Router 32-bit      | 42801         | 48361      | 91163 |
+| Router 32-bit with control part checkers | 58875  | 48361  | 107237  |
+| Router 32-bit with control part and Parity checkers * |   |       |  |
 | NI            | 22601          | 34438       | 57040  |
  
 
