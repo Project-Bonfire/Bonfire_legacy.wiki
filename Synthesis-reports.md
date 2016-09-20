@@ -7,7 +7,8 @@ All the results are based on AMS 0.18 um CMOS technology library
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
 | Router 32-bit      | 42801         | 48361      | 91163 |
-| Router 32-bit with control part checkers | 58875  | 48361  | 107237  |
+| Router 32-bit with full set of control part checkers | 61923  | 48361  | 110285  |
+| Router 32-bit with dominant control part checkers | 58875  | 48361  | 107237  |
 | Router 32-bit with control part and Parity checkers * |   |       |  |
 | NI            | 22601          | 34438       | 57040  |
  
