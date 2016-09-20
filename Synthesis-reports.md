@@ -11,7 +11,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Router 32-bit with full set of control part checkers with localization | 62375  | 48361  | 110736  |
 | Router 32-bit with dominant control part checkers | 58875  | 48361  | 107237  |
 | Router 32-bit with control part and Parity checkers * |   |       |  |
-| NI            | 22601          | 34438       | 57040  |
+| Network Interface (NI)            | 22601          | 34438       | 57040  |
  
 
 
