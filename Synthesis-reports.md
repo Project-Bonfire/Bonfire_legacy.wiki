@@ -12,7 +12,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Router 32-bit with dominant control part checkers | 58875  | 48361  | 107237  |
 | Router 32-bit with control part and Parity checkers * |   |       |  |
 | Network Interface (NI)            | 22601          | 34438       | 57040  |
- 
+| Counter Threshold Module          | 897            | 1168        | 2065   |
 
 
 Error Detection and correction units:
