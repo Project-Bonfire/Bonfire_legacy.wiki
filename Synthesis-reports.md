@@ -6,6 +6,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 | LBDR          | 211           | 324        | 536   |
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
+| FIFO one-hot with packet dropping and parity checker integrated  | 6748         | 9282      | 16031 |
 | Router 32-bit      | 42801         | 48361      | 91163 |
 | Router 32-bit with full set of control part checkers | 61923  | 48361  | 110285  |
 | Router 32-bit with full set of control part checkers with localization | 62375  | 48361  | 110736  |
