@@ -1,6 +1,6 @@
 All the results are based on AMS 0.18 um CMOS technology library
 
-|               | Combinational | Sequential | Sum   |
+|               | Combinational | Sequential | Total   |
 |---------------|---------------|------------|-------|
 | Arbiter       | 601           | 259        | 860   |
 | LBDR          | 211           | 324        | 536   |
@@ -18,7 +18,7 @@ All the results are based on AMS 0.18 um CMOS technology library
 
 Error Detection and correction units:
 
-|               | Combinational | Sequential | Sum   |
+|               | Combinational | Sequential | Total   |
 |---------------|---------------|------------|-------|
 | Hamming total |    8560       |    0       |  8560 |
 | Hamming enc   |    1484       |      0     | 1484  |
