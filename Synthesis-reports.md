@@ -7,7 +7,6 @@ All the results are based on AMS 0.18 um CMOS technology library
 | XBAR          | 2173          | 0          | 2173  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6748         | 9282      | 16031 |
-| Packet dropping mechanism + parity checker (in FIFO)  |         |      | 2032 |
 | Router 32-bit      | 42801         | 48361      | 91163 |
 | Router 32-bit with full set of control part checkers | 61923  | 48361  | 110285  |
 | Router 32-bit with full set of control part checkers with localization | 62375  | 48361  | 110736  |
@@ -25,7 +24,8 @@ Error Detection and correction units:
 | Hamming enc   |    1484       |      0     | 1484  |
 | Hamming dec   |    7050       |    0       |  7050 |
 | CRC           | 299           | 908        | 1207  |
-| Parity        | 663           | 0          | 663   |
+| Parity (as a stand-alone module in router)       | 663           | 0          | 663   |
+| Packet dropping mechanism + parity checker (in FIFO)  |         |      | 2032 |
 
 Pseudo-combinational circuits synthesis results
 
