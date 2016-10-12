@@ -1,5 +1,7 @@
 All the results are based on AMS 0.18 um CMOS technology library
 
+*Synthesis results for router with Handshaking-based flow control:*
+
 |               | Combinational | Sequential | Total   |
 |---------------|---------------|------------|-------|
 | Arbiter       | 601           | 259        | 860   |
