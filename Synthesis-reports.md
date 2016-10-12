@@ -24,10 +24,10 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | Arbiter_out   | 496           | 194        | 691     |
 | Allocator     | 6621          | 2596       | 9217    |
 | LBDR          | 237           | 324        | 561     |
-| XBAR          | 2173          | 0          | 2173  |
+| XBAR          | 2173          | 0          | 2173    |
 | FIFO one-hot  | 5464          | 8893       | 14357   |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6658       | 9282    | 15940  |
-| Router 32-bit      |         |      | |
+| Router 32-bit | 46374         | 48686      | 95061   |
 | Router 32-bit with packet dropping     |         |      | |
 
 Error Detection and correction units:
