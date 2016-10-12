@@ -19,11 +19,13 @@ All the results are based on AMS 0.18 um CMOS technology library.
 **Synthesis results for router with Credit-based flow control:**
 
 |               | Combinational | Sequential | Total   |
-|---------------|---------------|------------|-------|
-| Arbiter       |           |        |   |
-| LBDR          |           |        |   |
-| XBAR          |          |           |  |
-| FIFO one-hot  | 5464         | 8893      | 14357 |
+|---------------|---------------|------------|---------|
+| Arbiter_in    | 646           | 194        | 841     |
+| Arbiter_out   | 496           | 194        | 691     |
+| Allocator     | 6621          | 2596       | 9217    |
+| LBDR          | 237           | 324        | 561     |
+| XBAR          |               |            |         |
+| FIFO one-hot  | 5464          | 8893       | 14357   |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6658       | 9282    | 15940  |
 | Router 32-bit      |         |      | |
 | Router 32-bit with packet dropping     |         |      | |
