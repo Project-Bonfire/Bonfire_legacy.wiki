@@ -1,4 +1,4 @@
-All the results are based on AMS 0.18 um CMOS technology library
+All the results are based on AMS 0.18 um CMOS technology library.
 
 **Synthesis results for router with Handshaking-based flow control:**
 
@@ -17,6 +17,17 @@ All the results are based on AMS 0.18 um CMOS technology library
 | Network Interface (NI)            | 22601          | 34438       | 57040  |
 | Counter Threshold Module          | 897            | 1168        | 2065   |
 
+**Synthesis results for router with Credit-based flow control:**
+
+|               | Combinational | Sequential | Total   |
+|---------------|---------------|------------|-------|
+| Arbiter       |           |        |   |
+| LBDR          |           |        |   |
+| XBAR          |          |           |  |
+| FIFO one-hot  |          |       |  |
+| FIFO one-hot with packet dropping and parity checker integrated  |         |      | |
+| Router 32-bit      |         |      | |
+| Router 32-bit with packet dropping     |         |      | |
 
 Error Detection and correction units:
 
