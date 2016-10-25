@@ -9,6 +9,7 @@ Welcome to EHA Project Wiki, This project contains the following parts:
       * [[Data-Path error detection/correction mechanisms]] 
       * [[Synthesis reports]]
   * [[credit based router]]
-
+      * [[FIFO (with packet dropping)]]
+      * [[LBDR]]
+      * [[Allocator (for arbitration)]]
 * Light Weight (LV) Network 
-
