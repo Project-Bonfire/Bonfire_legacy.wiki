@@ -1,5 +1,5 @@
-Fig. 1 shows an overview of the same router architecture, but with credit-based flow control instead of CTS/RTS handshaking. 
+Fig. 1 shows an overview of the same router architecture, but with credit-based flow control. 
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/17666031/8fa4d6b4-6313-11e6-8b35-e1bce4ae5a78.png"  align="middle" alt="Figure2"> 
+<img src = "https://cloud.githubusercontent.com/assets/7483294/19738225/458e020a-9bbf-11e6-8069-75c235449cae.png"  align="middle" alt="Figure1"> 
 
 **Figure 1.** High level overview of the NoC router with credit-based flow control
