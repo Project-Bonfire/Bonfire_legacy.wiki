@@ -30,7 +30,18 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | Router 32-bit | 46374         | 48686      | 95061   |
 | Router 32-bit with packet dropping     |         |      | |
 
-Error Detection and correction units:
+**Synthesis results for Light-Weight (LV) router and LV network:**
+
+|               | Combinational | Sequential | Total   |
+|---------------|---------------|------------|---------|
+| Arbiter_out   |           |        |     |
+| Allocator     |          |       |    |
+| LBDR          |           |        |     |
+| XBAR          |          |          |    |
+| FIFO  |          |       |   |
+| Router LV 11-bit |         |      |   |
+
+**Error Detection and correction units:**
 
 |               | Combinational | Sequential | Total   |
 |---------------|---------------|------------|-------|
