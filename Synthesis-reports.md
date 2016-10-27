@@ -20,14 +20,14 @@ All the results are based on AMS 0.18 um CMOS technology library.
 
 |               | Combinational | Sequential | Total   |
 |---------------|---------------|------------|---------|
-| Arbiter_in    | 646           | 194        | 841     |
-| Arbiter_out   | 496           | 194        | 691     |
-| Allocator     | 6621          | 2596       | 9217    |
-| LBDR          | 237           | 324        | 561     |
-| XBAR          | 2173          | 0          | 2173    |
-| FIFO one-hot  | 5464          | 8893       | 14357   |
-| FIFO one-hot with packet dropping and parity checker integrated  | 6658       | 9282    | 15940  |
-| Router 32-bit | 46374         | 48686      | 95061   |
+| Arbiter_in    | 646          | 194       | 841    |
+| Arbiter_out   | 496          | 194       | 691    |
+| Allocator     | 6677         | 2596      | 9274   |
+| LBDR          | 237          | 324       | 561    |
+| XBAR          | 2173         |           | 2173   |
+| FIFO one-hot  | 5464         | 8893      | 14357  |
+| FIFO one-hot with packet dropping and parity checker integrated  |       |    |  |
+| Router 32-bit | 45426        | 48686     | 94112  |
 | Router 32-bit with packet dropping     |         |      | |
 
 **Synthesis results for Light-Weight (LV) router and LV network:**
