@@ -32,14 +32,14 @@ All the results are based on AMS 0.18 um CMOS technology library.
 
 **Synthesis results for Light-Weight (LV) router and LV network:**
 
-|               | Combinational | Sequential | Total   |
-|---------------|---------------|------------|---------|
-| Arbiter_out   |           |        |     |
-| Allocator     |          |       |    |
-| LBDR          |           |        |     |
-| XBAR          |          |          |    |
-| FIFO  |          |       |   |
-| Router LV 11-bit |         |      |   |
+|                  | Combinational | Sequential | Total   |
+|------------------|---------------|------------|---------|
+| Arbiter_out      | 462           | 194        | 657     |
+| Allocator        | 2909          | 1298       | 4208    |
+| LBDR             | 237           | 324        | 561     |
+| XBAR             | 886           |            | 886     |
+| FIFO             | 324           | 843        | 1168    |
+| Router LV 11-bit | 10375         | 7140       | 17515   |
 
 **Error Detection and correction units:**
 
