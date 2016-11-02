@@ -30,7 +30,9 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | FIFO one-hot with packet dropping and flit saving and parity checker integrated  | 6759      | 9282   | 16042 |
 | FIFO one-hot with packet dropping and fault classifier support and parity checker integrated  | 6768      | 9282   | 16050 |
 | Router 32-bit | 45426        | 48686     | 94112  |
-| Router 32-bit with packet dropping     |         |      | |
+| Router 32-bit with packet dropping, counter threshold fault classifier and LV support | 75104        | 59981     | 135085 |
+| Counter Threshold fault classifier | 903        | 1168     | 2071 |
+
 
 **Synthesis results for Light-Weight (LV) router and LV network:**
 
