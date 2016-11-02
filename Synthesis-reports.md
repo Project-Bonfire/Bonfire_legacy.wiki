@@ -42,6 +42,7 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | XBAR             | 886           | 0          | 886     |
 | FIFO             | 324           | 843        | 1168    |
 | Router LV 11-bit | 10375         | 7140       | 17515   |
+| LV Packetizer    | 2167          | 3505       | 5673   |
 
 **Error Detection and correction units:**
 
