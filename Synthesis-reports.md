@@ -26,8 +26,9 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | LBDR          | 237          | 324       | 561    |
 | XBAR          | 2173         | 0         | 2173   |
 | FIFO one-hot  | 5464         | 8893      | 14357  |
-| FIFO one-hot with packet dropping and parity checker integrated  |       |    |  |
-| FIFO one-hot with packet dropping and flit saving and parity checker integrated  |       |    |  |
+| FIFO one-hot with packet dropping and parity checker integrated  | 6762      | 9282   | 16045  |
+| FIFO one-hot with packet dropping and flit saving and parity checker integrated  | 6759      | 9282   | 16042 |
+| FIFO one-hot with packet dropping and fault classifier support and parity checker integrated  | 6768      | 9282   | 16050 |
 | Router 32-bit | 45426        | 48686     | 94112  |
 | Router 32-bit with packet dropping     |         |      | |
 
