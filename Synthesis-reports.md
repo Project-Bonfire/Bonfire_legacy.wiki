@@ -55,7 +55,6 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | Hamming dec   |    7050       |    0       |  7050 |
 | CRC           | 299           | 908        | 1207  |
 | Parity (as a stand-alone module in router)       | 663           | 0          | 663   |
-| Packet dropping mechanism + parity checker (in FIFO) * |         |      | |
 
 Pseudo-combinational circuits synthesis results
 
