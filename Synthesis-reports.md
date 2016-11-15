@@ -25,14 +25,14 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | LBDR          | 745          | 999       | 1744   |
 | LBDR with packet dropping    | 1109      | 1831   | 2940    |
 | XBAR          | 2173         | 0         | 2173   |
-| LV Network Packetizer    | 6508          | 2596       | 9105   |
+| LV Network Packetizer    | 2167          | 3505       | 5673   |
 | Counter Threshold fault classifier | 437        | 649     | 1086 |
 | FIFO one-hot  | 5464         | 8893      | 14357  |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6762      | 9282   | 16045  |
 | FIFO one-hot with packet dropping and flit saving and parity checker integrated  | 6759      | 9282   | 16042 |
 | FIFO one-hot with packet dropping and fault classifier support and parity checker integrated  | 6768      | 9282   | 16050 |
 | Router 32-bit | 47969        | 52059     | 100028  |
-| Router 32-bit with packet dropping, counter threshold fault classifier and LV support | 74785        | 61415     | 136200 |
+| Router 32-bit with packet dropping, counter threshold fault classifier and LV support | 77037        | 64920     | 141958 |
 
 
 **Synthesis results for Light-Weight (LV) router and LV network:**
