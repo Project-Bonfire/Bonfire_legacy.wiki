@@ -1,0 +1,1 @@
+Fig. shows an overview of a Network Interface (NI) module, used for packetizing and de-packetizing data between the Processing Element (PE) and the NoC router.
