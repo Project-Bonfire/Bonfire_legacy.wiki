@@ -4,8 +4,9 @@ Some of the features that make a router in the LV network light-weight compared 
 * Using a data-width of 11 bits (for transmitting classified fault information)
 * Using FIFOs with depth of one flit
 
-Fig. 1 shows an overview of the same router architecture, but with credit-based flow control. 
+It should be noted that in the LV router, the local port is divided to two parts: it accepts the packets ejected from the local port of the main NoC router, but when it wants to send data, packets can only be ejected to the Processing Element (PE). Fig. 1 shows an overview of the LV network along with the main NoC. For simplicity, details are not illustrated. 
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/19738609/c29aa504-9bc0-11e6-8caf-ce54b9bedf02.png"  align="middle" alt="Figure1"> 
 
-**Figure 1.** High level overview of the NoC router with credit-based flow control
+<img src = "https://cloud.githubusercontent.com/assets/7483294/20517394/8c58ec4c-b0a3-11e6-9d54-d2c57beb2344.png"  align="middle" alt="Figure1"> 
+
+**Figure 1.** High level overview of the LV network along with the main NoC
