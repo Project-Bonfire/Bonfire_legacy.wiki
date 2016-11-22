@@ -13,4 +13,4 @@ Welcome to EHA Project Wiki, This project contains the following parts:
       * [[FIFO (with packet dropping)]]
       * [[LBDR]]
       * [[Allocator (for arbitration)]]
-* [[Light Weight (LV) Network]]
+* [[Light Weight (LW) Network]]
