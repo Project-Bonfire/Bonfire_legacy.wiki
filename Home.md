@@ -14,3 +14,4 @@ Welcome to EHA Project Wiki, This project contains the following parts:
       * [[LBDR]]
       * [[Allocator (for arbitration)]]
 * [[Light-Weight (LW) Network]]
+* [[Network Interface (NI)]]
