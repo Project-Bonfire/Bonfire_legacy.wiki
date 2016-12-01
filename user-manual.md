@@ -1,1 +1,10 @@
-**This page needs updates!**
+1. Clone the repository
+2. open a terminal and navigate to the Bonfire directory
+3. make sure that your modelsim works properly from your terminal
+4. use the simulate.py script to generate and simulate the system.
+
+***
+
+### Examples
+* `python simulate.py -D 4 -credit_based_FC -Rand 0.1 -PS 8 8 -sim 10000 -end 11000` generates a 4X4 mesh NoC with credit based flow control and connects it to random traffic pattern generators with injection rate of 0.1 and packet length of 8. the script finally will inject the packets until 10000 ns. and runs the simulation for 110000. 
+    
