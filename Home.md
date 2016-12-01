@@ -1,4 +1,4 @@
-Welcome to EHA Project Wiki, This project contains the following parts:
+Welcome to Bonfire Project Wiki, This project contains the following parts:
 * NoC Routers:
   * [[Credit-based router]]
       * [[FIFO]]
