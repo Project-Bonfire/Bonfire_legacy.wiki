@@ -12,3 +12,8 @@ The credit-based flow control works as follows:
 * In case the next router reads the flit, it sends a credit back to the sender (upstream) router. This can be implemented in two ways, either just a one bit credit would be send, which increments the value of the counter in the upstream router by one, or it can also be a credit value (larger than one), which indicates how many slots of the input FIFO of the next router have been freed. In our router, we have opted for the first approach, therefore, a single credit bit is sent back from the downstream router to the upstream (sender).
 * In case the counter value in the current router (sender) becomes zero, transmission is stalled. 
 * Transmission continues again when the credit counter value increases (the next router's FIFO is not full).
+
+### Components
+* [[FIFO]]
+* [[LBDR]]
+* [[Allocator (for arbitration)]]
