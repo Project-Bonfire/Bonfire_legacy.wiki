@@ -13,7 +13,7 @@ Welcome to Bonfire Project Wiki, This project contains the following parts:
 To get started please refer to the [[user manual]] page.
 
 ***
-Project Contributors:
+### Project Contributors
 
     * Siavoosh Payandeh Azad
     * Karl Janson
