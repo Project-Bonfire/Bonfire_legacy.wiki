@@ -11,5 +11,7 @@ Welcome to EHA Project Wiki, This project contains the following parts:
 * [[Light-Weight (LW) Network]]
 * [[Synthesis reports]]  
 
+To get started please refer to the [[user manual]] page.
+
 ### Publications
 * 
