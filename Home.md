@@ -9,6 +9,7 @@ Welcome to Bonfire Project Wiki, This project contains the following parts:
 * [[Fault Management]]
 * [[Light-Weight (LW) Network]]
 * [[Synthesis reports]]  
+* [[Chip Implementation]]
 
 To get started please refer to the [[user manual]] page.
 
