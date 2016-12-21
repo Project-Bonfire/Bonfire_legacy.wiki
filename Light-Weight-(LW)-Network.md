@@ -10,3 +10,5 @@ It should be noted that in the LW router, the local port is divided to two parts
 <img src = "https://cloud.githubusercontent.com/assets/7483294/20517394/8c58ec4c-b0a3-11e6-9d54-d2c57beb2344.png"  align="middle" alt="Figure1"> 
 
 **Figure 1.** High level overview of the LW network along with the main NoC
+
+The general assumption is that LW network is fault free; or rather the probability for errors to be on a smaller area in comparison to the actual On-chip interconnect is low.
