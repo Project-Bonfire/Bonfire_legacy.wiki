@@ -1,1 +1,3 @@
-Current Bonfire Router has Data-path error detection and classification only (no correction scheme). It is done by checking parity of data(flit received) and then passed into a classifier for classifying if healthy, intermittent or permanently faulty based from SoCDep2 fault classifier design explorations (Classifier type 2: IJNR(Indirect, Jump, Non recyclable) type state transition - without CE Parameter,CE refers to Corrected Error and this capability has been removed.). 
+Current Bonfire Router has Data-path error detection and classification only (no correction scheme). It is done by checking parity of data(flit received) and then passed into a classifier for classifying if healthy, intermittent or permanently faulty based from SoCDep2 fault classifier design explorations 
+
+[Classifier type 2: IJNR(Indirect, Jump, Non recyclable) type state transition - without CE Parameter,CE refers to Corrected Error and this capability has been removed.] 
