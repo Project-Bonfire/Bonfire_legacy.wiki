@@ -2,6 +2,8 @@
 2. open a terminal and navigate to the Bonfire directory
 3. make sure that your modelsim works properly from your terminal
 4. use the simulate.py script to generate and simulate the system.
+5. all the simulation files would be stored in Bonfire/tmp/simul_temp folder
+
 
 ***
 
