@@ -19,6 +19,7 @@ To get started please refer to the [[user manual]] page.
     * Siavoosh Payandeh Azad
     * Karl Janson
     * Behrad Niazmand
+    * Hardi Selg
     * Tsotne Putkaradze
     * Nevin George 
     * Stephen Adeboye Oyeniran 
