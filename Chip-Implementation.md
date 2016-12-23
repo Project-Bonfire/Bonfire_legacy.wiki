@@ -5,4 +5,6 @@ The Following figure shows an actual chip implementation of a control part of a 
 
 ***
 ## 2nd chip
-2nd chip's big picture can be found [here](https://github.com/Project-Bonfire/Bonfire/files/654886/Routers_big_picture.pdf).
+2nd chip's big picture can be found in the figure below:
+
+<img width="750"   src="https://cloud.githubusercontent.com/assets/6337603/21461254/96301d12-c958-11e6-8860-efe689082bd7.png">
