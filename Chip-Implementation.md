@@ -2,9 +2,9 @@
 
 The Following figure shows an actual chip implementation (along with a high-level block diagram of the modules inside it) of a control part of a channel of the router with handshaking flow control along with the corresponding control part checkers (checkers for LBDR, Arbiter and control part of FIFO). Pre-layout Synthesis has been performed using AMS 0.18 um CMOS technology library.
 
-<img width="550"   src="https://cloud.githubusercontent.com/assets/7483294/22196829/70b6c220-e14f-11e6-9fac-8790e7fd07d9.png">
+<img width="650"   src="https://cloud.githubusercontent.com/assets/7483294/22196829/70b6c220-e14f-11e6-9fac-8790e7fd07d9.png">
 
-<img width="550"   src="https://cloud.githubusercontent.com/assets/7483294/21045050/552718cc-be07-11e6-9ed8-ff2afa54f204.png">
+<img width="650"   src="https://cloud.githubusercontent.com/assets/7483294/21045050/552718cc-be07-11e6-9ed8-ff2afa54f204.png">
 
 
 ***
