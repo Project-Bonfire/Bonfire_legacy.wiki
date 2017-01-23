@@ -11,7 +11,11 @@ Welcome to Bonfire Project Wiki, This project contains the following parts:
 * [[Synthesis reports]]  
 * [[Chip Implementation]]
 
+
 To get started please refer to the [[user manual]] page.
+
+<a href="https://youtu.be/OzL6hIlrKv4" target="_blank"><img src="http://img.youtube.com/vi/OzL6hIlrKv4/0.jpg"  
+alt="IMAGE ALT TEXT HERE" align="right" width="240" height="180" border="10" /></a>
 
 ***
 ### Project Contributors
