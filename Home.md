@@ -1,4 +1,4 @@
-<img width="350"  align="right" alt="" src="https://cloud.githubusercontent.com/assets/6337603/20792150/0dc06bf8-b7c9-11e6-90bf-643e3ee0f0b4.png">
+<img width="350"  align="right" alt="" src="https://cloud.githubusercontent.com/assets/6337603/22201424/3f3c954a-e16c-11e6-9ef9-e3fe965dde45.png">
 
 Welcome to Bonfire Project Wiki, This project contains the following parts:
 * NoC Routers:
