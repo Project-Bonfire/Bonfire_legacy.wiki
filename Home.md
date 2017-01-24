@@ -7,7 +7,7 @@ Welcome to Bonfire Project Wiki, This project contains the following parts:
 * Processing Element and [[Network Interface (NI)]]
 * [[Fault Detection]]
 * [[Fault Management]]
-* [[Light-Weight (LW) Network]]
+* [[Light-Weight (LW) Network (Deprecated)]]
 * [[Synthesis reports]]  
 * [[Chip Implementation]]
 
