@@ -6,7 +6,7 @@ Fig. 1 shows an overview of the same router architecture with credit-based flow 
 
 The credit-based flow control works as follows: 
 
-* Transmitter has a credit counter, which is initially equal to the number of free slots in the FIFO of the next router (in our case, it is initially equal to 4, which is the FIFO depth).
+* Transmitter has a credit counter, which is initially equal to the number of free slots in the FIFO of the next router (in our case, it is initially equal to 3, which is the **FIFO depth - 1**).
 * Every time a flit is sent, the counter gets decremented by one. 
 * The credit counter must also be updated in case the receiver (next router) reads a flit from its FIFO, since its buffer space is increased. 
 * In case the next router reads the flit, it sends a credit back to the sender (upstream) router. This can be implemented in two ways, either just a one bit credit would be send, which increments the value of the counter in the upstream router by one, or it can also be a credit value (larger than one), which indicates how many slots of the input FIFO of the next router have been freed. In our router, we have opted for the first approach, therefore, a single credit bit is sent back from the downstream router to the upstream (sender).
