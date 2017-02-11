@@ -34,17 +34,23 @@
 
 **How read_en signal is generated :** depends on the values of all read_en signals coming from the allocator unit (for different outputs) and also it depends on the value of empty signal. Read_en becomes activated (1) if there is a grant at least from one of the outputs and (2) if the FIFO is actually not empty. 
 
+----
+
 If write_en is high, write pointer must get updated (rotated one bit to the left): 
 *	write_pointer_in <= write_pointer(2 downto 0)&write_pointer(3); 
 
 Otherwise, it should preserve its previous value: 
 *	write_pointer_in <= write_pointer; 
 
+----
+
 If read_en is high and FIFO is not empty, read pointer must get updated (rotated one bit to the left): 
 *           read_pointer_in <= read_pointer(2 downto 0)&read_pointer(3); 
 
 Otherwise, it should preserve its previous value: 
 *           read_pointer_in <= read_pointer; 
+
+----
 
 If the data on the input of FIFO (RX) is valid, which means that valid_in is high, and also if the FIFO is not full, write_en becomes ‘1’, otherwise, it must stay ‘0’. 
 
@@ -54,10 +60,14 @@ Empty becomes one when :
 *	read_pointer = write_pointer
 Otherwise, it stays zero. 
 
+----
+
 Full signal becomes one when :       
 *	write_pointer = read_pointer(0)&read_pointer(3 downto 1) then
 (Write pointer is pointing to the one location slot after read pointer)
 Otherwise, it stays zero. 
+
+----
 
 Based on the value of write pointer, RX gets stored in the FIFO slot that write pointer is pointing to (write pointer is always one-hot, therefore, one bit is only set to one).  
 
