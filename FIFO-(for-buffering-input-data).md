@@ -16,3 +16,45 @@
 10. Empty signal (one of the output signals of FIFO) goes high when read pointer and write pointer, point to the same location (they are equal). Therefore, initially, when the router is also reset, FIFO is empty. 
 11. FIFO’s reset is active low, that means, when reset is ‘0’, the reset action happens. 
 12. The sequential part of FIFO is sensitive to the positive edge of clock. 
+
+**On reset (which can occur asynchronously from the clock):**
+
+* Read pointer gets initialized to “0001” (pointing to the first location slot of FIFO).
+* Write pointer gets initialized to “0001” (pointing to the first location slot of FIFO).
+* All FIFO slots (named as FIFO_MEM_i (I=1,2,3,4)) are initialized to zero value. 
+* credit_out signal is initialized to zero (initially no credit is given to previous router/NI). 
+
+**In the clock process of FIFO (at rising edge of clock):** 
+
+* Write pointer gets its new value (since it is a register). 
+* Read pointer gets its new value (since it is a register). 
+* credit_out signal gets “zero” value (no credit given to previous router/NI). 
+* if write_en is high (data can be written to FIFO), the input values of FIFO_MEM_i get written into the FIFO slots. 
+* If read_in is high (data can be read from FIFO), credit_out signal is set to ‘1’ (credit is given to previous router/NI). 
+
+**How read_en signal is generated :** depends on the values of all read_en signals coming from the allocator unit (for different outputs) and also it depends on the value of empty signal. Read_en becomes activated (1) if there is a grant at least from one of the outputs and (2) if the FIFO is actually not empty. 
+
+If write_en is high, write pointer must get updated (rotated one bit to the left): 
+*	write_pointer_in <= write_pointer(2 downto 0)&write_pointer(3); 
+Otherwise, it should preserve its previous value: 
+*	write_pointer_in <= write_pointer; 
+
+If read_en is high and FIFO is not empty, read pointer must get updated (rotated one bit to the left): 
+*           read_pointer_in <= read_pointer(2 downto 0)&read_pointer(3); 
+Otherwise, it should preserve its previous value: 
+*           read_pointer_in <= read_pointer; 
+
+If the data on the input of FIFO (RX) is valid, which means that valid_in is high, and also if the FIFO is not full, write_en becomes ‘1’, otherwise, it must stay ‘0’. 
+
+Empty becomes one when : 
+*	read_pointer = write_pointer
+Otherwise, it stays zero. 
+
+Full signal becomes one when :       
+*	write_pointer = read_pointer(0)&read_pointer(3 downto 1) then
+(Write pointer is pointing to the one location slot after read pointer)
+Otherwise, it stays zero. 
+
+Based on the value of write pointer, RX gets stored in the FIFO slot that write pointer is pointing to (write pointer is always one-hot, therefore, one bit is only set to one).  
+
+Based on the value of read pointer, the value of the data stored in the location that write pointer is pointing to it is sent to the Data_out output of FIFO (which is of width DATA_WIDTH) (read pointer is always one-hot, therefore, one bit is only set to one). Data_out output of FIFO goes to the XBAR, which later would be connected to the output port of the router. 
