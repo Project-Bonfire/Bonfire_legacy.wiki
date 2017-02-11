@@ -18,7 +18,7 @@ The credit-based flow control works as follows:
 * 5 port router. 5 input ports and 5 output ports. It is designed for a 2D Mesh NoC. 
 * Uses credit-based flow control and wormhole switching. 
 * The packet format is available online. A packet consists of one header flit (necessary), zero, one or more body flits (optional), and one tail flit (necessary).
-* Takes *2 clock cycles* for a flit to enter and exit the router. *(??)*
+* Takes **2 clock cycles** for a flit to enter and exit the router. **(??)**
 * Routing is implemented as logic-based in the router (no routing table used). 
 * Router uses round-robin arbitration (with dynamic prioritization and fairness, avoiding starvation). 
 
