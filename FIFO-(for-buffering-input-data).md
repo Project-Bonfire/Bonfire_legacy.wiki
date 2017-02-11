@@ -36,11 +36,13 @@
 
 If write_en is high, write pointer must get updated (rotated one bit to the left): 
 *	write_pointer_in <= write_pointer(2 downto 0)&write_pointer(3); 
+
 Otherwise, it should preserve its previous value: 
 *	write_pointer_in <= write_pointer; 
 
 If read_en is high and FIFO is not empty, read pointer must get updated (rotated one bit to the left): 
 *           read_pointer_in <= read_pointer(2 downto 0)&read_pointer(3); 
+
 Otherwise, it should preserve its previous value: 
 *           read_pointer_in <= read_pointer; 
 
