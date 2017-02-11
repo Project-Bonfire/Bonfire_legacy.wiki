@@ -1,3 +1,3 @@
-### First-In-First-Out (FIFO)
+## First-In-First-Out (FIFO)
 
-## Specifications
+### Specifications
