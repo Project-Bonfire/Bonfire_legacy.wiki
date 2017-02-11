@@ -32,4 +32,4 @@ The credit-based flow control works as follows:
 * [[FIFO (for buffering input data)]]
 * [[LBDR (for routing computation)]]
 * [[Allocator (for arbitration)]]
-* [[XBAR (Crossbar switch) (for arbitration)]]
+* [[XBAR (Crossbar switch) (for passing data to output)]]
