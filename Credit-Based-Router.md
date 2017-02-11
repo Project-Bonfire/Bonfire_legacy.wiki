@@ -22,8 +22,13 @@ The credit-based flow control works as follows:
 * Routing is implemented as logic-based in the router (no routing table used). 
 * Router uses round-robin arbitration (with dynamic prioritization and fairness, avoiding starvation). 
 
+**Customizable parameters of the router**
+* Data width of the router via DATA_WIDTH parameter (default value: 32) 
+* The address of the router via current_address parameter
+* Connectivity bits (Cx) of routing logic via Cx_rst parameter
+* The size of the network (network can only have a size of N x N) (possible values in our case: 2, and 4)
 
-### Components
+### Router Components
 * [[FIFO (for buffering input data)]]
 * [[LBDR (for routing computation)]]
 * [[Allocator (for arbitration)]]
