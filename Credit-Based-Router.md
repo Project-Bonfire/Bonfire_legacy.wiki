@@ -13,7 +13,10 @@ The credit-based flow control works as follows:
 * In case the counter value in the current router (sender) becomes zero, transmission is stalled. 
 * Transmission continues again when the credit counter value increases (the next router's FIFO is not full).
 
+### Router specifications
+
 ### Components
-* [[FIFO]]
-* [[LBDR]]
+* [[FIFO (for buffering input data)]]
+* [[LBDR (for routing computation)]]
 * [[Allocator (for arbitration)]]
+* [[XBAR (Crossbar switch) (for arbitration)]]
