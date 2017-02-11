@@ -17,3 +17,20 @@
 * If a Dimension-Ordered Routing (DOR) algorithm such as XY is chosen (Rxy is set to 00111100), The output Requests of LBDR must always follow the one-hot fashion. 
 * Since LBDR uses minimal routing, more than two output Requests cannot go active at the same time. 
 * If the packet (flit) has reached its destination, then only Req_L can go high and all other requests must be zero. Similarly, if the packet has not reached its destination, Req_L cannot go high. 
+
+On reset (which is asynchronous to clock): 
+* Rxy_reconf from input of the module goes to the Rxy signal (routing bits get initialized)
+* All Request outputs of LBDR (Req_FF) get initialized to zero. 
+* ReConf_FF_out gets initialized to zero. 
+
+
+Rxy can be fed via one of the following conditions: 
+* if ReConf_FF_out is set to one and the flit type is tail and the input FIFO is not empty and a grant has been given from the allocator unit from one of the output directions (basically if the last flit of the packet has left the router) : Rxy gets the value from Rx_reconf (input port of LBDR) and ReConf_FF_in becomes zero. 
+* if the case above does not hold, the Rxy gets its previous value and if the Reconfiguration command (Reconfig) from input is set to high, ReConf_FF_in becomes one. If Reconfig command is zero, Then ReConf_FF keeps its previous value. 
+
+At the rising edge of clock (The sequential part): 
+* Rxy_in goes to Rxy
+* The values of output requests for LBDR get their corresponding values. 
+* ReConf_FF also gets its value updated.  
+
+The condition for checking whether all the requests should become zero, is checked by checking that the flit type is tail and FIFO is not empty and one grant is given from one of the outputs (via allocator unit) => This means the last flit of the packet has left the router => so all the LBDR outputs should go to zero. 
