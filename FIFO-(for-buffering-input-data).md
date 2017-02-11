@@ -47,7 +47,7 @@ Otherwise, it should preserve its previous value:
 *           read_pointer_in <= read_pointer; 
 
 If the data on the input of FIFO (RX) is valid, which means that valid_in is high, and also if the FIFO is not full, write_en becomes ‘1’, otherwise, it must stay ‘0’. 
-
+----
 Empty becomes one when : 
 *	read_pointer = write_pointer
 Otherwise, it stays zero. 
