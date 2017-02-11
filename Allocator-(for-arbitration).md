@@ -29,11 +29,10 @@ Once grant is generated, The select line of XBAR (crossbar switch) for N output 
 
 On reset : 
 
-* For allocator itself: 
-  All credit counters for all output directions get maximum value (3), meaning that the network is without any traffic, therefore, all FIFOs have all their slots free. 
+* All credit counters for all output directions get maximum value (3), meaning that the network is without any traffic, therefore, all FIFOs have all their slots free. 
 
-* For Arbiter_in: 
+* **For Arbiter_in:** 
   In its internal FSM, the state gets initialized to IDLE. 
 
-* For Arbiter_out: 
+* **For Arbiter_out:** 
   In its internal FSM, the state gets initialized to IDLE. 
