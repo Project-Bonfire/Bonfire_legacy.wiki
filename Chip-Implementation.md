@@ -11,4 +11,6 @@ The Following figure shows an actual chip implementation (along with a high-leve
 ## 2nd chip
 2nd chip's block diagram can be found in the figure below:
 
+For fault injectors, since we want to test the checkers in the second chip, we have located the FI modules in the inputs of checkers (which are fed from internal signals and pseudo- and functional outputs of the main circuit, but not the inputs of the circuit). 
+
 <img width="750"   src="https://cloud.githubusercontent.com/assets/6337603/21461254/96301d12-c958-11e6-8860-efe689082bd7.png">
