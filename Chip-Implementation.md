@@ -15,6 +15,6 @@ The Following figure shows an actual chip implementation (along with a high-leve
 
 For fault injectors, since we want to test the checkers in the second chip, we have located the FI modules in the inputs of checkers (which are fed from internal signals and pseudo- and functional outputs of the main circuit, but not the inputs of the circuit), The structure of the fault injector used and the chain between the router components used for feeding in the fault injection values, compatible with IJTAG interface are shown in the following figures: 
 
- <img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/24656709/28a67be4-194c-11e7-826b-53a5d4e907a7.png">
+ <img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/24674213/57ae5790-1983-11e7-9de1-d49d9b14d3c4.png">
 
 <img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/24656710/2a127410-194c-11e7-9851-f673124658f7.png">
