@@ -23,3 +23,13 @@ For fault injectors, since we want to test the checkers in the second chip, we h
  <img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/24674213/57ae5790-1983-11e7-9de1-d49d9b14d3c4.png">
 
 <img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/24656710/2a127410-194c-11e7-9851-f673124658f7.png">
+
+The chain of the components connected (used for IJTAG) for customized routers in a 2x2 NoC are shown in the following figures (The chip includes the customized routers): 
+
+<img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/25063638/eeef2f68-21f2-11e7-8f97-7ae1e6db3b89.png">
+
+<img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/25063641/ef165250-21f2-11e7-9402-5ad9dfe3bb7e.png">
+
+<img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/25063640/ef13efb0-21f2-11e7-8a06-93ae0a46ee9b.png">
+
+<img width="750"   src="https://cloud.githubusercontent.com/assets/7483294/25063639/ef13b09a-21f2-11e7-8d10-85f55bf0d6b6.png">
