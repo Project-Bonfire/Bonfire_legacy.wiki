@@ -32,4 +32,4 @@ Fig. 1 shows an overview of the same router architecture with credit-based flow 
 * [[FIFO (for buffering input data)]]
 * [[LBDR (for routing computation)]]
 * [[Allocator (for arbitration)]]
-* [[XBAR (Crossbar switch) (for passing data to output)]]
+* [[XBAR (Crossbar switch)]]
