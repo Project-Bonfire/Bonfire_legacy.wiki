@@ -7,6 +7,7 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | Arbiter       | 601           | 259        | 860   |
 | LBDR          | 211           | 324        | 536   |
 | XBAR          | 2173          | 0          | 2173  |
+| XBAR (3-port router for 2x2 Mesh)          | 1284          | 0          | 1284  |
 | FIFO one-hot  | 5105          | 8893       | 13999 |
 | Router 32-bit      | 42801         | 48361      | 91163 |
 | Router 32-bit with full set of control part checkers | 61923  | 48361  | 110285  |
