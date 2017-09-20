@@ -32,4 +32,4 @@ alt="IMAGE ALT TEXT HERE" align="right" width="240" height="180" border="10" /><
 
 ### Publications
 
-[1] **"From Online Fault Detection to Fault Management in Network-on-Chips: A Ground-Up Approach"**. Siavoosh Payandeh Azad, Behrad Niazmand, Karl Janson, Nevin George, Adeboye Stephen Oyeniran, Tsotne Putkaradze,Apneet Kaur, Jaan Raik, Gert Jervan, Raimund Ubar, Thomas Hollstein, DDECS 2017 (To be indexed on IEEE Xplore)
+[1] S. P. Azad et al., **"From online fault detection to fault management in Network-on-Chips: A ground-up approach,"** 2017 IEEE 20th International Symposium on Design and Diagnostics of Electronic Circuits & Systems (DDECS), Dresden, 2017, pp. 48-53.
