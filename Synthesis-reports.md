@@ -38,7 +38,7 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | Router 32-bit with packet dropping, counter threshold fault classifier (non-LV, using NoC to send fault info) with control part checkers integrated and grouped *  | 83209        | 74638     | 157848 |
 
 
-**Synthesis results for Light-Weight (LV) router and LV network:**
+**{{strikethrough| Synthesis results for Light-Weight (LV) router and LV network:}} Deprecated!**
 
 |                  | Combinational | Sequential | Total   |
 |------------------|---------------|------------|---------|
