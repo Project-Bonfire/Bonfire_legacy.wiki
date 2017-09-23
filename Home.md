@@ -33,4 +33,5 @@ alt="IMAGE ALT TEXT HERE" align="right" width="240" height="180" border="10" /><
 ### Publication(s)
 
 [1] S. P. Azad et al., **"From online fault detection to fault management in Network-on-Chips: A ground-up approach,"** 2017 IEEE 20th International Symposium on Design and Diagnostics of Electronic Circuits & Systems (DDECS), Dresden, 2017, pp. 48-53.
+
 [2] S. P. Azad, B. Niazmand, A. K. Sandhu, J. Raik, G. Jervan and T. Hollstein, **"Automated area and coverage optimization of minimal latency checkers,"** 2017 22nd IEEE European Test Symposium (ETS), Limassol, 2017, pp. 1-2.
