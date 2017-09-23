@@ -1,4 +1,4 @@
-### Lower level checkrs:
+### Lower level checkers:
 
 ![](https://cloud.githubusercontent.com/assets/6337603/16547338/dab5ff10-4172-11e6-945c-878ae0801147.png)
 
