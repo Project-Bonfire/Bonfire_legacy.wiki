@@ -1,6 +1,6 @@
 Fig. 1 shows an overview of the same router architecture with credit-based flow control. 
 
-<img src = "https://cloud.githubusercontent.com/assets/7483294/19738609/c29aa504-9bc0-11e6-8caf-ce54b9bedf02.png"  align="middle" alt="Figure1"> 
+<img src = "https://user-images.githubusercontent.com/7483294/31229560-d6368154-a9e9-11e7-94aa-25878fade972.png"  align="middle" alt="Figure1"> 
 
 **Figure 1.** High level overview of the NoC router with credit-based flow control
 
