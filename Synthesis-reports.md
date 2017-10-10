@@ -34,7 +34,7 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | FIFO one-hot with packet dropping and flit saving and parity checker integrated  | 6759      | 9282   | 16042 |
 | FIFO one-hot with packet dropping and fault classifier support and parity checker integrated  | 6768      | 9282   | 16050 |
 | Router 32-bit | 47969        | 52059     | 100028  |
-| Router 32-bit with packet dropping, counter threshold fault classifier and LV support | 77037        | 64920     | 141958 |
+<s>| Router 32-bit with packet dropping, counter threshold fault classifier and LV support | 77037        | 64920     | 141958 |</s>
 | Router 32-bit with packet dropping, counter threshold fault classifier (non-LV, using NoC to send fault info) without checkers  | 75200        | 60498     | 135698 |
 | Router 32-bit with packet dropping, counter threshold fault classifier (non-LV, using NoC to send fault info) with control part checkers integrated and grouped *  | 83209        | 74638     | 157848 |
 
