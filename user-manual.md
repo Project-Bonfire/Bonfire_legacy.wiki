@@ -24,7 +24,8 @@ git clone [paste the address]
 cad -> cad -> 2
 5. Go to Bonfire folder
 6. Make sure you have python installed. Type: 
-python simulate.py -D 4 -credit_based_FC -Rand 0.01 -PS 8 8 -sim 10000 -end 11000
+
+`python simulate.py -D 4 -credit_based_FC -Rand 0.01 -PS 8 8 -sim 10000 -end 11000`
 
 This will simulate a 4x4 2D Mesh NoC with credit-based flow control Bonfire router. You can of course change the packet injection rate and packet length and simulation time. 
 
