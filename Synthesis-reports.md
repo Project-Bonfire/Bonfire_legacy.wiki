@@ -27,7 +27,7 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | LBDR          | 745          | 999       | 1744   |
 | LBDR with packet dropping    | 1109      | 1831   | 2940    |
 | XBAR          | 2173         | 0         | 2173   |
-| LV Network Packetizer    | 702.7          | 1168.47       | 1871.2  |
+| <s>LV Network Packetizer</s> **Deprecated!**| <s>702.7</s>          | <s>1168.47</s>       | <s>1871.2</s>  |
 | Counter Threshold fault classifier | 437        | 649     | 1086 |
 | FIFO one-hot  | 5464         | 8893      | 14357  |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6762      | 9282   | 16045  |
