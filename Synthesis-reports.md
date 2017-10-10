@@ -27,16 +27,14 @@ All the results are based on AMS 0.18 um CMOS technology library.
 | LBDR          | 745          | 999       | 1744   |
 | LBDR with packet dropping    | 1109      | 1831   | 2940    |
 | XBAR          | 2173         | 0         | 2173   |
-<!-- | <s>LV Network Packetizer</s> **Deprecated!**| <s>702.7</s>          | <s>1168.47</s>       | <s>1871.2</s>  | -->
 | Counter Threshold fault classifier | 437        | 649     | 1086 |
 | FIFO one-hot  | 5464         | 8893      | 14357  |
 | FIFO one-hot with packet dropping and parity checker integrated  | 6762      | 9282   | 16045  |
 | FIFO one-hot with packet dropping and flit saving and parity checker integrated  | 6759      | 9282   | 16042 |
 | FIFO one-hot with packet dropping and fault classifier support and parity checker integrated  | 6768      | 9282   | 16050 |
 | Router 32-bit | 47969        | 52059     | 100028  |
-<!-- | <s>Router 32-bit with packet dropping, counter threshold fault classifier and LV support </s> **Deprecated!**| <s>77037</s>        | <s>64920</s>     | <s>141958</s> | -->
-| Router 32-bit with packet dropping, counter threshold fault classifier (non-LV, using NoC to send fault info) without checkers  | 75200        | 60498     | 135698 |
-| Router 32-bit with packet dropping, counter threshold fault classifier (non-LV, using NoC to send fault info) with control part checkers integrated and grouped *  | 83209        | 74638     | 157848 |
+| Router 32-bit with packet dropping, counter threshold fault classifier (using NoC to send fault diagnosis information) | 75200        | 60498     | 135698 |
+| Router 32-bit with packet dropping, counter threshold fault classifier (using NoC to send fault diagnosis information) with grouped and abstracted control part checkers *  | 83209        | 74638     | 157848 |
 
 
 <!-- **<s>Synthesis results for Light-Weight (LV) router and LV network:</s> Deprecated!**
