@@ -8,7 +8,7 @@
 ***
 
 ### Examples
-* `python simulate.py -D 4 -credit_based_FC -Rand 0.1 -PS 8 8 -sim 10000 -end 11000` generates a 4X4 mesh NoC with credit based flow control and connects it to random traffic pattern generators with injection rate of 0.1 and packet length of 8. the script finally will inject the packets until 10000 ns. and runs the simulation for 110000. 
+* `python simulate.py -D 4 -credit_based_FC -Rand 0.01 -PS 8 8 -sim 10000 -end 11000` generates a 4X4 mesh NoC with credit based flow control and connects it to random traffic pattern generators with injection rate of 0.1 and packet length of 8. the script finally will inject the packets until 10000 ns. and runs the simulation for 11000. 
 
 * `python simulate.py -D 2 -credit_based_FC -packet_drop -FC -FI -NI_Test -SHMU -Rand 0.01 -PS 8 8 -sim 10000 -end 11000` generates a 2x2 credit based router with packet dropping FIFO and Fault injectors with SHMU mapped on processing elements. (the Testbench fakes the PEs).
 
