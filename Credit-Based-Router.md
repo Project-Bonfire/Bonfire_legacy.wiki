@@ -40,33 +40,54 @@ Header Flit
  '----------------------------------------------------------------------'
 
 SOURCE ADDRESS is added automatically by the NI (the processor has no control over it)
+
 DESTINATION ADDRESS is writen in the first write by the PE in FIFO_Data_out(13 downto 0)
 
+
 Body Flit 1
+
  32   3bits           14 bits            14 bits              1bit     0
+
  .----------------------------------------------------------------------.
+
  | flit type|    PACKET LENGTH   |          PACKET ID      |parity bit  |
+
  '----------------------------------------------------------------------'
 
+
 PACEKT ID is determined and added by the NI (the processor has no control over it)
+
 PACKET LENGTH is written in the 2nd write by PE in FIFO_Data_out(27 downto 14)
 
 Other body flits
+
  32   3bits           28 bits                                  1bit     0
+
  .----------------------------------------------------------------------.
+
  | flit type|    PAYLOAD DATA                              |parity bit  |
+
  '----------------------------------------------------------------------'
 
+
 PAYLOAD DATA is written by the PE in FIFO_Data_out(27 downto 0)
+
 
 Tail flits
+
  32   3bits           28 bits                                  1bit     0
+
  .----------------------------------------------------------------------.
+
  | flit type|    PAYLOAD DATA                              |parity bit  |
+
  '----------------------------------------------------------------------'
 
+
 PAYLOAD DATA is written by the PE in FIFO_Data_out(27 downto 0)
+
 all the following signals are for sending data from processor to NoC.
+
 
 ### Router Components
 * [[FIFO (for buffering input data)]]
