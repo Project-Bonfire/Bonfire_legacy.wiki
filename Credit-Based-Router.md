@@ -96,7 +96,8 @@ PAYLOAD DATA is written by the PE in FIFO_Data_out(27 downto 0)
 all the following signals are for sending data from processor to NoC.
 
 
-### Router Components
+### Detailed information
+* [[Packet format]]
 * [[FIFO (for buffering input data)]]
 * [[LBDR (for routing computation)]]
 * [[Allocator (for arbitration)]]
