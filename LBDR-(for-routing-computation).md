@@ -37,12 +37,23 @@ The condition for checking whether all the requests should become zero, is check
 
 ### Routing and Connectivity Bit Formatting
 
-*Connectivity Bits*
+**Connectivity Bits**
+
+The connectivity bits specify if there is a connection on the specific cardinal direction to the router (connectivity bit is '1') or not (connectivity bit is '0').
+
+[[images/connectivity_bits.png]]
+
+The mapping of the connectivity bits to the directions can be seen in the figure above. In case of the turn model shown in the figure.
 
 
-*Routing Bits*
+**Routing Bits**
+
 Routing bits are used to define the turn model (the routing algorithm). Normally every router use the same routing configuration (although there exceptions, e.g. odd-even routing). A turn model consists of 8 turns, out of which some will be enabled and some will be disabled to form a turn model. A turn is defined as a case when a flit would change its cardinal direction while passing through the router (e.g. enters the router from north and exits in west). Different turn models differ on the number and location of enabled and disabled turns. However, not all turns are useful, if the turn model is not constrained enough, if will cause a deadlock. On the other hand, if the turn model is too constraint, it does not provide full connectivity. Also it should be noted that U-turns are always disallowed.
 
-The list and comparison of all usable turn models can be seen here: [http://turnmodel.pld.ttu.ee/index.php/2d-turn-models/]
+The list and comparison of all usable turn models can be seen here: [[http://turnmodel.pld.ttu.ee/index.php/2d-turn-models/]]
 
+[[images/turn_model.png]]
 
+The mapping of the turns to the routing bits can be seen in the figure above. In case of the turn model shown in the figure, the resulting routing bit vector would look like the following:
+
+`Rxy = 00111100`
