@@ -41,7 +41,7 @@ The condition for checking whether all the requests should become zero, is check
 
 The connectivity bits specify if there is a connection on the specific cardinal direction to the router (connectivity bit is '1') or not (connectivity bit is '0').
 
-![connectivity bits](images/connectivity_bits.png){:height="24px" width="48px"}
+![connectivity bits](images/connectivity_bits.png)
 
 The mapping of the connectivity bits to the directions can be seen in the figure above. In case of the turn model shown in the figure.
 
