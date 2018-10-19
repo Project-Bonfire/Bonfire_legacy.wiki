@@ -52,7 +52,7 @@ Routing bits are used to define the turn model (the routing algorithm). Normally
 
 The list and comparison of all usable turn models can be seen here: [[http://turnmodel.pld.ttu.ee/index.php/2d-turn-models/]]
 
-![routing bit mapping](images/turn_model.png){:width="50%"}
+<img src="images/turn_model.png" width="50%">
 
 The mapping of the turns to the routing bits can be seen in the figure above. In case of the turn model shown in the figure, the resulting routing bit vector would look like the following:
 
