@@ -35,7 +35,7 @@ At the rising edge of clock (The sequential part):
 
 The condition for checking whether all the requests should become zero, is checked by checking that the flit type is tail and FIFO is not empty and one grant is given from one of the outputs (via allocator unit) => This means the last flit of the packet has left the router => so all the LBDR outputs should go to zero.
 
-## Routing and Connectivity Bit Formatting
+## Routing and Connectivity Bit Mapping
 
 ### Connectivity Bits
 
